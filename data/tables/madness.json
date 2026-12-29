@@ -1,0 +1,1311 @@
+{
+ "source": "CoC 7e 守秘人规则书 第八章（表Ⅶ–表Ⅹ）",
+ "boutImmediate": [
+  {
+   "roll": 1,
+   "name": "失忆",
+   "desc": "调查员会发现自己只记得最后身处的安全地点，却没有任何来到这里的记忆。例如，调查员前一刻还在家中吃着早饭，下一刻就已经直面着不知名的怪物。这将会持续1D10轮。"
+  },
+  {
+   "roll": 2,
+   "name": "假性残疾",
+   "desc": "调查员陷入了心理性的失明，失聪或躯体缺失感中，持续1D10轮。"
+  },
+  {
+   "roll": 3,
+   "name": "暴力倾向",
+   "desc": "调查员陷入了六亲不认的暴力行为中，对周围的敌人与友方进行着无差别的攻击，持续1D10轮。"
+  },
+  {
+   "roll": 4,
+   "name": "偏执",
+   "desc": "调查员陷入了严重的偏执妄想之中，持续１Ｄ１０轮。所有人都想要伤害他们；没有人可以信任；他们正在被监视；有人背叛了他们；他们见到的都是诡计。"
+  },
+  {
+   "roll": 5,
+   "name": "人际依赖",
+   "desc": "守秘人适当参考调查员的背景中重要之人的条目，调查员因为一些原因而将他人误认为了他重要的人，考虑他们的关系性质，调查员会据此行动，持续1D10轮"
+  },
+  {
+   "roll": 6,
+   "name": "昏厥",
+   "desc": "调查员当场昏倒，并需要1D10轮才能苏醒。."
+  },
+  {
+   "roll": 7,
+   "name": "逃避行为",
+   "desc": "调查员会用任何的手段试图逃离现在所处的位置，即使这意味着开走唯一一辆交通工具并将其它人抛诸脑后，调查员会试图逃离1D10轮。"
+  },
+  {
+   "roll": 8,
+   "name": "竭嘶底里",
+   "desc": "调查员表现出大笑，哭泣，嘶吼，害怕等的极端情绪表现，持续1D10轮。"
+  },
+  {
+   "roll": 9,
+   "name": "恐惧",
+   "desc": "调查员投一个D100或者由守秘人选择，来从恐惧症状表中选择一个恐惧源，就算这一恐惧源并不存在，调查员也会在接下来的1D10轮内想象它存在。"
+  },
+  {
+   "roll": 10,
+   "name": "躁狂",
+   "desc": "调查员投一个D100或者由守秘人选择，来从躁狂症状表中选择一个躁狂的诱因，在接下来的1D10轮内，调查员会渴望沉溺于他新的躁狂症中。疯狂发作——总结症状如果调查员的疯狂发作在远离其他调查员同伴的情况下发生，或者是所有在场的调查员同时进入疯狂发作的情况，守秘人可以简单地让行动快进并描述结果。守秘人可以描述调查员所做的疯狂的行为，或者简单的描述调查员在疯狂发作结束时他们所见的自己所处的环境。在这种情况下，调查员往往会在疯狂中迷失自身并不为玩家所控数个小时甚至更久。（通常是1D10个小时或者由守秘人自行决定）。注意，调查员在这几分钟甚至几个小时中的行为并不被玩家所知，而是被守秘人简单概括了。守秘人可能只会简单地描述调查员重拾理智时他们所处的陌生场景，而调查员并不记得他们去了哪里、他们做了些什么。绝大多数的结果都需要让调查员及早离开导致自身发狂的地点。但如果这是调查员无法做到的，那守秘人应该适当的修正结果。如果有其它在场的调查员看到或者听到了那位发疯的调查员离去时的动静，那么守秘人应该给予他们一个机会来干涉这件事的发生。那么，如果一位疯狂的调查员在疯狂发作结束之前遇到了另一个调查员，守秘人应该移临时移交回调查员的控制权并允许其扮演现场的情况。这可能导致预期中的结果被打断。依照表Ⅷ：疯狂发作-总结症状掷骰以决定疯狂发作的症状，或者由守秘人选择一项合适的。哈维正在趁夜调查着一间办公室。当他打开了一个保险柜，他发现里头有一个金属罐，在他试着取出的一瞬间，他仿佛听见了有一个熟悉的声音突然传进了他的脑中并与之交谈着——是他死去不久的一位朋友。玩家进行了哈维的理智检定并失败了，这使得哈维损失了６点理智值。守秘人在这时要求哈维又进行了一次智力检定，同时哈维在这时成功了——这让他瞬间明白了刚才与他对话的声音到底意味着什么。哈维陷入了临时性疯狂中，并开始疯狂发作。因为哈维现在正是单独在办公室中，守秘人选择使用“总结症状”并骰出了４，这意味着着哈维陷入了暴力倾向之中。守秘人决定哈维胡乱破坏房间，寻找隐藏的摄像头、窃听器和扬声器。守秘人这么对玩家描述：“当你清醒的时候，差不多已经过去了３个小时，你发现你所在的办公室一片狼藉，而在一旁的墙边，一位头"
+  }
+ ],
+ "boutSummary": [
+  {
+   "roll": 1,
+   "name": "失忆",
+   "desc": "回过神来，调查员们发现自己身处一个陌生的地方，并忘记了自己是谁。记忆会随时间缓缓恢复。"
+  },
+  {
+   "roll": 2,
+   "name": "被窃",
+   "desc": "调查员在1D10小时后恢复清醒，发觉自己被盗，身体毫发无损。如果调查员携带着宝贵之物（见调查员背景），做幸运检定来决定其是否被盗。其他所有贵重品无需检定自动消失。"
+  },
+  {
+   "roll": 3,
+   "name": "遍体鳞伤",
+   "desc": "调查员在1D10小时后恢复清醒，发现自己身上满是拳痕和瘀伤。生命值减少到疯狂前的一半，但这不会造成重伤。调查员没有被窃。这种伤害从何而来由守秘人决定。"
+  },
+  {
+   "roll": 4,
+   "name": "暴力倾向",
+   "desc": "调查员陷入强烈的暴力与破坏欲之中。当调查员回过神来时，他们做过什么可能很明显，可能被他们记住，也可能并不。调查员对谁或何物施以暴力，他们是杀人还是仅仅造成了伤害，由守秘人决定。"
+  },
+  {
+   "roll": 5,
+   "name": "极端信念",
+   "desc": "查看调查员背景中的思想信念，调查员会采取极端和疯狂的表现手段展示他们的思想信念之一。比如一个信教者可能之后被发现正在地铁上高声布道。"
+  },
+  {
+   "roll": 6,
+   "name": "重要之人",
+   "desc": "考虑调查员背景中的重要之人，及其重要的原因。在1D10小时或更久的时间中，调查员将不顾一切地接近那个人，并按照他们之间的关系做出行动。"
+  },
+  {
+   "roll": 7,
+   "name": "被收容",
+   "desc": "调查员在精神病院病房或警察局牢房中回过神来，他们可能会慢慢回想起导致自己被关在这里的事情。"
+  },
+  {
+   "roll": 8,
+   "name": "逃避行为",
+   "desc": "调查员恢复清醒时发现自己在很远的地方，也许迷失在荒郊野岭，或是在驶向远方的列车或长途汽车上。"
+  },
+  {
+   "roll": 9,
+   "name": "恐惧",
+   "desc": "调查员患上一个新的恐惧症。在表Ⅸ：恐惧症状表上骰1个D100来决定症状，或由守秘人选择一个。调查员在1D10小时后回过神来，并开始为避开恐惧源而采取任何措施。"
+  },
+  {
+   "roll": 10,
+   "name": "躁狂",
+   "desc": "调查员患上一个新的躁狂症。在表Ⅹ：躁狂症状表上骰1个D100来决定症状，或由守秘人选择一个。调查员会在1d10小时后恢复理智。在这次疯狂发作中，调查员将完全沉浸于其新的躁狂症状。这对旁人来说是否明显取决于守秘人和玩家。"
+  }
+ ],
+ "phobias": [
+  {
+   "roll": 1,
+   "name": "洗澡恐惧症",
+   "latin": "Ablutophobia",
+   "desc": "对于洗涤或洗澡的恐惧｡"
+  },
+  {
+   "roll": 2,
+   "name": "恐高症",
+   "latin": "Acrophobia",
+   "desc": "对于身处高处的恐惧｡"
+  },
+  {
+   "roll": 3,
+   "name": "飞行恐惧症",
+   "latin": "Aerophobia",
+   "desc": "对飞行的恐惧｡"
+  },
+  {
+   "roll": 4,
+   "name": "广场恐惧症",
+   "latin": "Agoraphobia",
+   "desc": "对于开放的(拥挤)公共场所的恐惧｡"
+  },
+  {
+   "roll": 5,
+   "name": "恐鸡症",
+   "latin": "Alektorophobia",
+   "desc": "对鸡的恐惧｡"
+  },
+  {
+   "roll": 6,
+   "name": "大蒜恐惧症",
+   "latin": "Alliumphobia",
+   "desc": "对大蒜的恐惧｡"
+  },
+  {
+   "roll": 7,
+   "name": "乘车恐惧症",
+   "latin": "Amaxophobia",
+   "desc": "对于乘坐地面载具的恐惧｡"
+  },
+  {
+   "roll": 8,
+   "name": "恐风症",
+   "latin": "Ancraophobia",
+   "desc": "对风的恐惧｡"
+  },
+  {
+   "roll": 9,
+   "name": "男性恐惧症",
+   "latin": "Androphobia",
+   "desc": "对于成年男性的恐惧｡"
+  },
+  {
+   "roll": 10,
+   "name": "恐英症",
+   "latin": "Anglophobia",
+   "desc": "对英格兰或英格兰文化的恐惧｡"
+  },
+  {
+   "roll": 11,
+   "name": "恐花症",
+   "latin": "Anthophobia",
+   "desc": "对花的恐惧｡"
+  },
+  {
+   "roll": 12,
+   "name": "截肢者恐惧症",
+   "latin": "Apotemnophobia",
+   "desc": "对截肢者的恐惧｡"
+  },
+  {
+   "roll": 13,
+   "name": "蜘蛛恐惧症",
+   "latin": "Arachnophobia",
+   "desc": "对蜘蛛的恐惧｡"
+  },
+  {
+   "roll": 14,
+   "name": "闪电恐惧症",
+   "latin": "Astraphobia",
+   "desc": "对闪电的恐惧｡"
+  },
+  {
+   "roll": 15,
+   "name": "废墟恐惧症",
+   "latin": "Atephobia",
+   "desc": "对遗迹或残址的恐惧｡"
+  },
+  {
+   "roll": 16,
+   "name": "长笛恐惧症",
+   "latin": "Aulophobia",
+   "desc": "对长笛的恐惧｡"
+  },
+  {
+   "roll": 17,
+   "name": "细菌恐惧症",
+   "latin": "Bacteriophobia",
+   "desc": "对细菌的恐惧｡"
+  },
+  {
+   "roll": 18,
+   "name": "导弹/子弹恐惧症",
+   "latin": "Ballistophobia",
+   "desc": "对导弹或子弹的恐惧｡"
+  },
+  {
+   "roll": 19,
+   "name": "跌落恐惧症",
+   "latin": "Basophobia",
+   "desc": "对于跌倒或摔落的恐惧｡"
+  },
+  {
+   "roll": 20,
+   "name": "书籍恐惧症",
+   "latin": "Bibliophobia",
+   "desc": "对书籍的恐惧｡"
+  },
+  {
+   "roll": 21,
+   "name": "植物恐惧症",
+   "latin": "Botanophobia",
+   "desc": "对植物的恐惧｡"
+  },
+  {
+   "roll": 22,
+   "name": "美女恐惧症",
+   "latin": "Caligynephobia",
+   "desc": "对美貌女性的恐惧｡"
+  },
+  {
+   "roll": 23,
+   "name": "寒冷恐惧症",
+   "latin": "Cheimaphobia",
+   "desc": "对寒冷的恐惧｡"
+  },
+  {
+   "roll": 24,
+   "name": "恐钟表症",
+   "latin": "Chronomentrophobia",
+   "desc": "对于钟表的恐惧｡"
+  },
+  {
+   "roll": 25,
+   "name": "幽闭恐惧症",
+   "latin": "Claustrophobia",
+   "desc": "对于处在封闭的空间中的恐惧｡"
+  },
+  {
+   "roll": 26,
+   "name": "小丑恐惧症",
+   "latin": "Coulrophobia",
+   "desc": "对小丑的恐惧｡"
+  },
+  {
+   "roll": 27,
+   "name": "恐犬症",
+   "latin": "Cynophobia",
+   "desc": "对狗的恐惧｡"
+  },
+  {
+   "roll": 28,
+   "name": "恶魔恐惧症",
+   "latin": "Demonophobia",
+   "desc": "对邪灵或恶魔的恐惧｡"
+  },
+  {
+   "roll": 29,
+   "name": "人群恐惧症",
+   "latin": "Demophobia",
+   "desc": "对人群的恐惧｡"
+  },
+  {
+   "roll": 30,
+   "name": "牙科恐惧症①",
+   "latin": "Dentophobia",
+   "desc": "对牙医的恐惧｡"
+  },
+  {
+   "roll": 31,
+   "name": "丢弃恐惧症",
+   "latin": "Disposophobia",
+   "desc": "对于丢弃物件的恐惧(贮藏癖)｡"
+  },
+  {
+   "roll": 32,
+   "name": "皮毛恐惧症",
+   "latin": "Doraphobia",
+   "desc": "对动物皮毛的恐惧｡"
+  },
+  {
+   "roll": 33,
+   "name": "过马路恐惧症",
+   "latin": "Dromophobia",
+   "desc": "对于过马路的恐惧｡"
+  },
+  {
+   "roll": 34,
+   "name": "教堂恐惧症",
+   "latin": "Ecclesiophobia",
+   "desc": "对教堂的恐惧｡"
+  },
+  {
+   "roll": 35,
+   "name": "镜子恐惧症",
+   "latin": "Eisoptrophobia",
+   "desc": "对镜子的恐惧｡"
+  },
+  {
+   "roll": 36,
+   "name": "针尖恐惧症",
+   "latin": "Enetophobia",
+   "desc": "对针或大头针的恐惧｡"
+  },
+  {
+   "roll": 37,
+   "name": "昆虫恐惧症",
+   "latin": "Entomophobia",
+   "desc": "对昆虫的恐惧｡"
+  },
+  {
+   "roll": 38,
+   "name": "恐猫症",
+   "latin": "Felinophobia",
+   "desc": "对猫的恐惧｡"
+  },
+  {
+   "roll": 39,
+   "name": "过桥恐惧症",
+   "latin": "Gephyrophobia",
+   "desc": "对于过桥的恐惧｡"
+  },
+  {
+   "roll": 40,
+   "name": "恐老症",
+   "latin": "Gerontophobia",
+   "desc": "对于老年人或变老的恐惧｡"
+  },
+  {
+   "roll": 41,
+   "name": "恐女症",
+   "latin": "Gynophobia",
+   "desc": "对女性的恐惧｡"
+  },
+  {
+   "roll": 42,
+   "name": "恐血症",
+   "latin": "Haemaphobia",
+   "desc": "对血的恐惧｡"
+  },
+  {
+   "roll": 43,
+   "name": "宗教罪行恐惧症",
+   "latin": "Hamartophobia",
+   "desc": "对宗教罪行的恐惧｡"
+  },
+  {
+   "roll": 44,
+   "name": "触摸恐惧症",
+   "latin": "Haphophobia",
+   "desc": "对于被触摸的恐惧｡"
+  },
+  {
+   "roll": 45,
+   "name": "爬虫恐惧症",
+   "latin": "Herpetophobia",
+   "desc": "对爬行动物的恐惧｡"
+  },
+  {
+   "roll": 46,
+   "name": "迷雾恐惧症",
+   "latin": "Homichlophobia",
+   "desc": "对雾的恐惧｡"
+  },
+  {
+   "roll": 47,
+   "name": "火器恐惧症",
+   "latin": "Hoplophobia",
+   "desc": "对火器的恐惧｡"
+  },
+  {
+   "roll": 48,
+   "name": "恐水症",
+   "latin": "Hydrophobia",
+   "desc": "对水的恐惧｡"
+  },
+  {
+   "roll": 49,
+   "name": "催眠恐惧症①",
+   "latin": "Hypnophobia",
+   "desc": "对于睡眠或被催眠的恐惧｡"
+  },
+  {
+   "roll": 50,
+   "name": "白袍恐惧症",
+   "latin": "Iatrophobia",
+   "desc": "对医生的恐惧｡"
+  },
+  {
+   "roll": 51,
+   "name": "鱼类恐惧症",
+   "latin": "Ichthyophobia",
+   "desc": "对鱼的恐惧｡"
+  },
+  {
+   "roll": 52,
+   "name": "蟑螂恐惧症",
+   "latin": "Katsaridaphobia",
+   "desc": "对蟑螂的恐惧｡"
+  },
+  {
+   "roll": 53,
+   "name": "雷鸣恐惧症",
+   "latin": "Keraunophobia",
+   "desc": "对雷声的恐惧｡"
+  },
+  {
+   "roll": 54,
+   "name": "蔬菜恐惧症",
+   "latin": "Lachanophobia",
+   "desc": "对蔬菜的恐惧｡"
+  },
+  {
+   "roll": 55,
+   "name": "噪音恐惧症",
+   "latin": "Ligyrophobia",
+   "desc": "对刺耳噪音的恐惧｡"
+  },
+  {
+   "roll": 56,
+   "name": "恐湖症",
+   "latin": "Limnophobia",
+   "desc": "对湖泊的恐惧｡"
+  },
+  {
+   "roll": 57,
+   "name": "机械恐惧症",
+   "latin": "Mechanophobia",
+   "desc": "对机器或机械的恐惧｡"
+  },
+  {
+   "roll": 58,
+   "name": "巨物恐惧症",
+   "latin": "Megalophobia",
+   "desc": "对于庞大物件的恐惧｡"
+  },
+  {
+   "roll": 59,
+   "name": "捆绑恐惧症",
+   "latin": "Merinthophobia",
+   "desc": "对于被捆绑或紧缚的恐惧｡"
+  },
+  {
+   "roll": 60,
+   "name": "流星恐惧症",
+   "latin": "Meteorophobia",
+   "desc": "对流星或陨石的恐惧｡"
+  },
+  {
+   "roll": 61,
+   "name": "孤独恐惧症",
+   "latin": "Monophobia",
+   "desc": "对于一人独处的恐惧｡"
+  },
+  {
+   "roll": 62,
+   "name": "不洁恐惧症",
+   "latin": "Mysophobia",
+   "desc": "对污垢或污染的恐惧｡"
+  },
+  {
+   "roll": 63,
+   "name": "黏液恐惧症",
+   "latin": "Myxophobia",
+   "desc": "对黏液(史莱姆)的恐惧｡"
+  },
+  {
+   "roll": 64,
+   "name": "尸体恐惧症",
+   "latin": "Necrophobia",
+   "desc": "对尸体的恐惧｡"
+  },
+  {
+   "roll": 65,
+   "name": "数字8恐惧症",
+   "latin": "Octophobia",
+   "desc": "对数字8的恐惧｡"
+  },
+  {
+   "roll": 66,
+   "name": "恐牙症",
+   "latin": "Odontophobia",
+   "desc": "对牙齿的恐惧｡"
+  },
+  {
+   "roll": 67,
+   "name": "恐梦症",
+   "latin": "Oneirophobia",
+   "desc": "对梦境的恐惧｡"
+  },
+  {
+   "roll": 68,
+   "name": "称呼恐惧症",
+   "latin": "Onomatophobia",
+   "desc": "对于特定词语的恐惧｡"
+  },
+  {
+   "roll": 69,
+   "name": "恐蛇症",
+   "latin": "Ophidiophobia",
+   "desc": "对蛇的恐惧｡"
+  },
+  {
+   "roll": 70,
+   "name": "恐鸟症",
+   "latin": "Ornithophobia",
+   "desc": "对鸟的恐惧｡"
+  },
+  {
+   "roll": 71,
+   "name": "寄生虫恐惧症",
+   "latin": "Parasitophobia",
+   "desc": "对寄生虫的恐惧｡"
+  },
+  {
+   "roll": 72,
+   "name": "人偶恐惧症",
+   "latin": "Pediophobia",
+   "desc": "对人偶的恐惧｡"
+  },
+  {
+   "roll": 73,
+   "name": "吞咽恐惧症",
+   "latin": "Phagophobia",
+   "desc": "对于吞咽或被吞咽的恐惧｡"
+  },
+  {
+   "roll": 74,
+   "name": "药物恐惧症",
+   "latin": "Pharmacophobia",
+   "desc": "对药物的恐惧｡"
+  },
+  {
+   "roll": 75,
+   "name": "幽灵恐惧症",
+   "latin": "Phasmophobia",
+   "desc": "对鬼魂的恐惧｡"
+  },
+  {
+   "roll": 76,
+   "name": "日光恐惧症",
+   "latin": "Phenogophobia",
+   "desc": "对日光的恐惧｡"
+  },
+  {
+   "roll": 77,
+   "name": "胡须恐惧症",
+   "latin": "Pogonophobia",
+   "desc": "对胡须的恐惧｡"
+  },
+  {
+   "roll": 78,
+   "name": "河流恐惧症",
+   "latin": "Potamophobia",
+   "desc": "对河流的恐惧｡"
+  },
+  {
+   "roll": 79,
+   "name": "酒精恐惧症",
+   "latin": "Potophobia",
+   "desc": "对酒或酒精的恐惧｡"
+  },
+  {
+   "roll": 80,
+   "name": "恐火症",
+   "latin": "Pyrophobia",
+   "desc": "对火的恐惧｡"
+  },
+  {
+   "roll": 81,
+   "name": "魔法恐惧症",
+   "latin": "Rhabdophobia",
+   "desc": "对魔法的恐惧｡"
+  },
+  {
+   "roll": 82,
+   "name": "黑暗恐惧症",
+   "latin": "Scotophobia",
+   "desc": "对黑暗或夜晚的恐惧｡"
+  },
+  {
+   "roll": 83,
+   "name": "恐月症",
+   "latin": "Selenophobia",
+   "desc": "对月亮的恐惧｡"
+  },
+  {
+   "roll": 84,
+   "name": "火车恐惧症",
+   "latin": "Siderodromophobia",
+   "desc": "对于乘坐火车出行的恐惧｡"
+  },
+  {
+   "roll": 85,
+   "name": "恐星症",
+   "latin": "Siderophobia",
+   "desc": "对星星的恐惧｡"
+  },
+  {
+   "roll": 86,
+   "name": "狭室恐惧症",
+   "latin": "Stenophobia",
+   "desc": "对狭小物件或地点的恐惧｡"
+  },
+  {
+   "roll": 87,
+   "name": "对称恐惧症",
+   "latin": "Symmetrophobia",
+   "desc": "对对称的恐惧｡"
+  },
+  {
+   "roll": 88,
+   "name": "活埋恐惧症",
+   "latin": "Taphephobia",
+   "desc": "对于被活埋或墓地的恐惧｡"
+  },
+  {
+   "roll": 89,
+   "name": "公牛恐惧症",
+   "latin": "Taurophobia",
+   "desc": "对公牛的恐惧｡"
+  },
+  {
+   "roll": 90,
+   "name": "电话恐惧症",
+   "latin": "Telephonophobia",
+   "desc": "对电话的恐惧｡"
+  },
+  {
+   "roll": 91,
+   "name": "怪物恐惧症①",
+   "latin": "Teratophobia",
+   "desc": "对怪物的恐惧｡"
+  },
+  {
+   "roll": 92,
+   "name": "深海恐惧症",
+   "latin": "Thalassophobia",
+   "desc": "对海洋的恐惧｡"
+  },
+  {
+   "roll": 93,
+   "name": "手术恐惧症",
+   "latin": "Tomophobia",
+   "desc": "对外科手术的恐惧｡"
+  },
+  {
+   "roll": 94,
+   "name": "十三恐惧症",
+   "latin": "Triskadekaphobia",
+   "desc": "对数字13的恐惧症｡"
+  },
+  {
+   "roll": 95,
+   "name": "衣物恐惧症",
+   "latin": "Vestiphobia",
+   "desc": "对衣物的恐惧｡"
+  },
+  {
+   "roll": 96,
+   "name": "女巫恐惧症",
+   "latin": "Wiccaphobia",
+   "desc": "对女巫与巫术的恐惧｡"
+  },
+  {
+   "roll": 97,
+   "name": "黄色恐惧症",
+   "latin": "Xanthophobia",
+   "desc": "对黄色或“黄”字的恐惧｡"
+  },
+  {
+   "roll": 98,
+   "name": "外语恐惧症",
+   "latin": "Xenoglossophobia",
+   "desc": "对外语的恐惧｡"
+  },
+  {
+   "roll": 99,
+   "name": "异域恐惧症",
+   "latin": "Xenophobia",
+   "desc": "对陌生人或外国人的恐惧｡"
+  },
+  {
+   "roll": 100,
+   "name": "动物恐惧症",
+   "latin": "Zoophobia",
+   "desc": "对动物的恐惧｡"
+  }
+ ],
+ "manias": [
+  {
+   "roll": 1,
+   "name": "沐浴癖",
+   "latin": "Ablutomania",
+   "desc": "执着于清洗自己｡"
+  },
+  {
+   "roll": 2,
+   "name": "犹豫癖",
+   "latin": "Aboulomania",
+   "desc": "病态地犹豫不定｡"
+  },
+  {
+   "roll": 3,
+   "name": "喜暗狂",
+   "latin": "Achluomania",
+   "desc": "对黑暗的过度热爱｡"
+  },
+  {
+   "roll": 4,
+   "name": "喜高狂",
+   "latin": "Acromaniaheights",
+   "desc": "狂热迷恋高处｡"
+  },
+  {
+   "roll": 5,
+   "name": "亲切癖",
+   "latin": "Agathomania",
+   "desc": "病态地对他人友好｡"
+  },
+  {
+   "roll": 6,
+   "name": "喜旷症",
+   "latin": "Agromania",
+   "desc": "强烈地倾向于待在开阔空间中｡"
+  },
+  {
+   "roll": 7,
+   "name": "喜尖狂",
+   "latin": "Aichmomania",
+   "desc": "痴迷于尖锐或锋利的物体｡"
+  },
+  {
+   "roll": 8,
+   "name": "恋猫狂",
+   "latin": "Ailuromania",
+   "desc": "近乎病态地对猫友善｡"
+  },
+  {
+   "roll": 9,
+   "name": "疼痛癖",
+   "latin": "Algomania",
+   "desc": "痴迷于疼痛｡"
+  },
+  {
+   "roll": 10,
+   "name": "喜蒜狂",
+   "latin": "Alliomania",
+   "desc": "痴迷于大蒜｡"
+  },
+  {
+   "roll": 11,
+   "name": "乘车癖",
+   "latin": "Amaxomania",
+   "desc": "痴迷于乘坐车辆｡"
+  },
+  {
+   "roll": 12,
+   "name": "欣快癖",
+   "latin": "Amenomania",
+   "desc": "不正常地感到喜悦｡"
+  },
+  {
+   "roll": 13,
+   "name": "喜花狂",
+   "latin": "Anthomania",
+   "desc": "痴迷于花朵｡"
+  },
+  {
+   "roll": 14,
+   "name": "计算癖",
+   "latin": "Arithmomania",
+   "desc": "狂热地痴迷于数字｡"
+  },
+  {
+   "roll": 15,
+   "name": "消费癖",
+   "latin": "Asoticamania",
+   "desc": "鲁莽冲动地消费｡"
+  },
+  {
+   "roll": 16,
+   "name": "隐居癖*",
+   "latin": "Automania",
+   "desc": "过度地热爱独自隐居｡(原文如此,存疑,Automania实际上是恋车癖)"
+  },
+  {
+   "roll": 17,
+   "name": "芭蕾癖",
+   "latin": "Balletmania",
+   "desc": "痴迷于芭蕾舞｡"
+  },
+  {
+   "roll": 18,
+   "name": "窃书癖",
+   "latin": "Biliokleptomania",
+   "desc": "无法克制偷窃书籍的冲动｡"
+  },
+  {
+   "roll": 19,
+   "name": "恋书狂",
+   "latin": "Bibliomania",
+   "desc": "痴迷于书籍和/或阅读｡"
+  },
+  {
+   "roll": 20,
+   "name": "磨牙癖",
+   "latin": "Bruxomania",
+   "desc": "无法克制磨牙的冲动｡"
+  },
+  {
+   "roll": 21,
+   "name": "灵臆症",
+   "latin": "Cacodemomania",
+   "desc": "病态地坚信自己已被一个邪恶的灵体占据｡"
+  },
+  {
+   "roll": 22,
+   "name": "美貌狂",
+   "latin": "Callomania",
+   "desc": "痴迷于自身的美貌｡"
+  },
+  {
+   "roll": 23,
+   "name": "地图狂",
+   "latin": "Cartacoethes",
+   "desc": "在何时何处都无法控制查阅地图的冲动｡"
+  },
+  {
+   "roll": 24,
+   "name": "跳跃狂",
+   "latin": "Catapedamania",
+   "desc": "痴迷于从高处跳下｡"
+  },
+  {
+   "roll": 25,
+   "name": "喜冷症",
+   "latin": "Cheimatomania",
+   "desc": "对寒冷或寒冷的物体的反常喜爱｡"
+  },
+  {
+   "roll": 26,
+   "name": "舞蹈狂",
+   "latin": "Choreomania",
+   "desc": "无法控制地起舞或发颤｡"
+  },
+  {
+   "roll": 27,
+   "name": "恋床癖",
+   "latin": "Clinomania",
+   "desc": "过度地热爱待在床上｡"
+  },
+  {
+   "roll": 28,
+   "name": "恋墓狂",
+   "latin": "Coimetormania",
+   "desc": "痴迷于墓地｡"
+  },
+  {
+   "roll": 29,
+   "name": "色彩狂",
+   "latin": "Coloromania",
+   "desc": "痴迷于某种颜色｡"
+  },
+  {
+   "roll": 30,
+   "name": "小丑狂",
+   "latin": "Coulromania",
+   "desc": "痴迷于小丑｡"
+  },
+  {
+   "roll": 31,
+   "name": "恐惧狂",
+   "latin": "Countermania",
+   "desc": "执着于经历恐怖的场面｡"
+  },
+  {
+   "roll": 32,
+   "name": "杀戮癖",
+   "latin": "Dacnomania",
+   "desc": "痴迷于杀戮｡"
+  },
+  {
+   "roll": 33,
+   "name": "魔臆症",
+   "latin": "Demonomania",
+   "desc": "病态地坚信自己已被恶魔附身｡"
+  },
+  {
+   "roll": 34,
+   "name": "抓挠癖",
+   "latin": "Dermatillomania",
+   "desc": "执着于抓挠自己的皮肤｡"
+  },
+  {
+   "roll": 35,
+   "name": "正义狂",
+   "latin": "Dikemania",
+   "desc": "痴迷于目睹正义被伸张｡"
+  },
+  {
+   "roll": 36,
+   "name": "嗜酒狂",
+   "latin": "Dipsomania",
+   "desc": "反常地渴求酒精｡"
+  },
+  {
+   "roll": 37,
+   "name": "毛皮狂",
+   "latin": "Doramania",
+   "desc": "痴迷于拥有毛皮｡(存疑)"
+  },
+  {
+   "roll": 38,
+   "name": "赠物癖",
+   "latin": "Doromania",
+   "desc": "痴迷于赠送礼物｡"
+  },
+  {
+   "roll": 39,
+   "name": "漂泊症",
+   "latin": "Drapetomania",
+   "desc": "执着于逃离｡"
+  },
+  {
+   "roll": 40,
+   "name": "漫游癖",
+   "latin": "Ecdemiomania",
+   "desc": "执着于四处漫游｡"
+  },
+  {
+   "roll": 41,
+   "name": "自恋狂",
+   "latin": "Egomania",
+   "desc": "近乎病态地以自我为中心或自我崇拜｡"
+  },
+  {
+   "roll": 42,
+   "name": "职业狂",
+   "latin": "Empleomania",
+   "desc": "对于工作的无尽病态渴求｡"
+  },
+  {
+   "roll": 43,
+   "name": "臆罪症",
+   "latin": "Enosimania",
+   "desc": "病态地坚信自己带有罪孽｡"
+  },
+  {
+   "roll": 44,
+   "name": "学识狂",
+   "latin": "Epistemomania",
+   "desc": "痴迷于获取学识｡"
+  },
+  {
+   "roll": 45,
+   "name": "静止癖",
+   "latin": "Eremiomania",
+   "desc": "执着于保持安静｡"
+  },
+  {
+   "roll": 46,
+   "name": "乙醚上瘾",
+   "latin": "Etheromania",
+   "desc": "渴求乙醚｡"
+  },
+  {
+   "roll": 47,
+   "name": "求婚狂",
+   "latin": "Gamomania",
+   "desc": "痴迷于进行奇特的求婚｡"
+  },
+  {
+   "roll": 48,
+   "name": "狂笑癖",
+   "latin": "Geliomania",
+   "desc": "无法自制地,强迫性的大笑｡"
+  },
+  {
+   "roll": 49,
+   "name": "巫术狂",
+   "latin": "Goetomania",
+   "desc": "痴迷于女巫与巫术｡"
+  },
+  {
+   "roll": 50,
+   "name": "写作癖",
+   "latin": "Graphomania",
+   "desc": "痴迷于将每一件事写下来｡"
+  },
+  {
+   "roll": 51,
+   "name": "裸体狂",
+   "latin": "Gymnomania",
+   "desc": "执着于裸露身体｡"
+  },
+  {
+   "roll": 52,
+   "name": "妄想狂",
+   "latin": "Habromania",
+   "desc": "近乎病态地充满愉快的妄想(而不顾现实状况如何)｡"
+  },
+  {
+   "roll": 53,
+   "name": "蠕虫狂",
+   "latin": "Helminthomania",
+   "desc": "过度地喜爱蠕虫｡"
+  },
+  {
+   "roll": 54,
+   "name": "枪械狂",
+   "latin": "Hoplomania",
+   "desc": "痴迷于火器｡"
+  },
+  {
+   "roll": 55,
+   "name": "饮水狂",
+   "latin": "Hydromania",
+   "desc": "反常地渴求水分｡"
+  },
+  {
+   "roll": 56,
+   "name": "喜鱼癖",
+   "latin": "Ichthyomania",
+   "desc": "痴迷于鱼类｡"
+  },
+  {
+   "roll": 57,
+   "name": "图标狂",
+   "latin": "Iconomania",
+   "desc": "痴迷于图标与肖像｡"
+  },
+  {
+   "roll": 58,
+   "name": "偶像狂",
+   "latin": "Idolomania",
+   "desc": "痴迷于甚至愿献身于某个偶像｡"
+  },
+  {
+   "roll": 59,
+   "name": "信息狂",
+   "latin": "Infomania",
+   "desc": "痴迷于积累各种信息与资讯｡"
+  },
+  {
+   "roll": 60,
+   "name": "射击狂",
+   "latin": "Klazomania",
+   "desc": "反常地执着于射击｡"
+  },
+  {
+   "roll": 61,
+   "name": "偷窃癖",
+   "latin": "Kleptomania",
+   "desc": "反常地执着于偷窃｡"
+  },
+  {
+   "roll": 62,
+   "name": "噪音癖",
+   "latin": "Ligyromania",
+   "desc": "无法自制地执着于制造响亮或刺耳的噪音｡"
+  },
+  {
+   "roll": 63,
+   "name": "喜线癖",
+   "latin": "Linonomania",
+   "desc": "痴迷于线绳｡"
+  },
+  {
+   "roll": 64,
+   "name": "彩票狂",
+   "latin": "Lotterymania",
+   "desc": "极端地执着于购买彩票｡"
+  },
+  {
+   "roll": 65,
+   "name": "抑郁症",
+   "latin": "Lypemania",
+   "desc": "近乎病态的重度抑郁倾向｡"
+  },
+  {
+   "roll": 66,
+   "name": "巨石狂",
+   "latin": "Megalithomania",
+   "desc": "当站在石环中或立起的巨石旁时,就会近乎病态地写出各种奇怪的创意｡"
+  },
+  {
+   "roll": 67,
+   "name": "旋律狂",
+   "latin": "Melomania",
+   "desc": "痴迷于音乐或一段特定的旋律｡"
+  },
+  {
+   "roll": 68,
+   "name": "作诗癖",
+   "latin": "Metromania",
+   "desc": "无法抑制地想要不停作诗｡"
+  },
+  {
+   "roll": 69,
+   "name": "憎恨癖",
+   "latin": "Misomania",
+   "desc": "憎恨一切事物,痴迷于憎恨某个事物或团体｡"
+  },
+  {
+   "roll": 70,
+   "name": "偏执狂",
+   "latin": "Monomania",
+   "desc": "近乎病态地痴迷与专注某个特定的想法或创意｡"
+  },
+  {
+   "roll": 71,
+   "name": "夸大癖",
+   "latin": "Mythomania",
+   "desc": "以一种近乎病态的程度说谎或夸大事物｡"
+  },
+  {
+   "roll": 72,
+   "name": "臆想症",
+   "latin": "Nosomania",
+   "desc": "妄想自己正在被某种臆想出的疾病折磨｡"
+  },
+  {
+   "roll": 73,
+   "name": "记录癖",
+   "latin": "Notomania",
+   "desc": "执着于记录一切事物(例如摄影)｡"
+  },
+  {
+   "roll": 74,
+   "name": "恋名狂",
+   "latin": "Onomamania",
+   "desc": "痴迷于名字(人物的､地点的､事物的)｡"
+  },
+  {
+   "roll": 75,
+   "name": "称名癖",
+   "latin": "Onomatomania",
+   "desc": "无法抑制地不断重复某个词语的冲动｡"
+  },
+  {
+   "roll": 76,
+   "name": "剔指癖",
+   "latin": "Onychotillomania",
+   "desc": "执着于剔指甲｡"
+  },
+  {
+   "roll": 77,
+   "name": "恋食癖",
+   "latin": "Opsomania",
+   "desc": "对某种食物的病态热爱｡"
+  },
+  {
+   "roll": 78,
+   "name": "抱怨癖",
+   "latin": "Paramania",
+   "desc": "一种在抱怨时产生的近乎病态的愉悦感｡"
+  },
+  {
+   "roll": 79,
+   "name": "面具狂",
+   "latin": "Personamania",
+   "desc": "执着于佩戴面具｡"
+  },
+  {
+   "roll": 80,
+   "name": "幽灵狂",
+   "latin": "Phasmomania",
+   "desc": "痴迷于幽灵｡"
+  },
+  {
+   "roll": 81,
+   "name": "谋杀癖",
+   "latin": "Phonomania",
+   "desc": "病态的谋杀倾向｡"
+  },
+  {
+   "roll": 82,
+   "name": "渴光癖",
+   "latin": "Photomania",
+   "desc": "对光的病态渴求｡"
+  },
+  {
+   "roll": 83,
+   "name": "背德癖",
+   "latin": "Planomania",
+   "desc": "病态地渴求违背社会道德(原文如此,存疑,Planomania实际上是漂泊症)｡"
+  },
+  {
+   "roll": 84,
+   "name": "求财癖",
+   "latin": "Plutomania",
+   "desc": "对财富的强迫性的渴望｡"
+  },
+  {
+   "roll": 85,
+   "name": "欺骗狂",
+   "latin": "Pseudomania",
+   "desc": "无法抑制的执着于撒谎｡"
+  },
+  {
+   "roll": 86,
+   "name": "纵火狂",
+   "latin": "Pyromania",
+   "desc": "执着于纵火｡"
+  },
+  {
+   "roll": 87,
+   "name": "提问狂",
+   "latin": "Questiong-Asking Mania",
+   "desc": "执着于提问｡"
+  },
+  {
+   "roll": 88,
+   "name": "挖鼻癖",
+   "latin": "Rhinotillexomania",
+   "desc": "执着于挖鼻子｡"
+  },
+  {
+   "roll": 89,
+   "name": "涂鸦癖",
+   "latin": "Scribbleomania",
+   "desc": "沉迷于涂鸦｡"
+  },
+  {
+   "roll": 90,
+   "name": "列车狂",
+   "latin": "Siderodromomania",
+   "desc": "认为火车或类似的依靠轨道交通的旅行方式充满魅力｡"
+  },
+  {
+   "roll": 91,
+   "name": "臆智症",
+   "latin": "Sophomania",
+   "desc": "臆想自己拥有难以置信的智慧｡"
+  },
+  {
+   "roll": 92,
+   "name": "科技狂",
+   "latin": "Technomania",
+   "desc": "痴迷于新的科技｡"
+  },
+  {
+   "roll": 93,
+   "name": "臆咒狂",
+   "latin": "Thanatomania",
+   "desc": "坚信自己已被某种死亡魔法所诅咒｡"
+  },
+  {
+   "roll": 94,
+   "name": "臆神狂",
+   "latin": "Theomania",
+   "desc": "坚信自己是一位神灵｡"
+  },
+  {
+   "roll": 95,
+   "name": "抓挠癖",
+   "latin": "Titillomaniac",
+   "desc": "抓挠自己的强迫倾向｡"
+  },
+  {
+   "roll": 96,
+   "name": "手术狂",
+   "latin": "Tomomania",
+   "desc": "对进行手术的不正常爱好｡"
+  },
+  {
+   "roll": 97,
+   "name": "拔毛癖",
+   "latin": "Trichotillomania",
+   "desc": "执着于拔下自己的头发｡"
+  },
+  {
+   "roll": 98,
+   "name": "臆盲症",
+   "latin": "Typhlomania",
+   "desc": "病理性的失明｡"
+  },
+  {
+   "roll": 99,
+   "name": "嗜外狂",
+   "latin": "Xenomania",
+   "desc": "痴迷于异国的事物｡"
+  },
+  {
+   "roll": 100,
+   "name": "喜兽癖",
+   "latin": "Zoomania",
+   "desc": "对待动物的态度近乎疯狂地友好｡"
+  }
+ ]
+}

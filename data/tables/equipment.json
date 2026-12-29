@@ -1,0 +1,5180 @@
+{
+ "kind": "equipment",
+ "title": "装备与物价表",
+ "source": "《克苏鲁的呼唤》第七版 附录Ⅲ 物价表（PDF 365–371 / 书 364–370）",
+ "count": 563,
+ "notes": [
+  "价格为原书列出的平均价格，KP 可按需增减。",
+  "1920 年代与 现代 两组价格；部分条目按类别细分（见 subcategory）。",
+  "※ 为原书注释标记：12 号霰弹枪组件为自制改装件，详见原书。"
+ ],
+ "eras": {
+  "1920s": {
+   "label": "1920 年代",
+   "categories": [
+    "男装",
+    "女装",
+    "个人卫生",
+    "食材",
+    "外出用餐",
+    "酒水",
+    "住宿",
+    "房产",
+    "家具",
+    "家用电器等",
+    "医疗用品",
+    "户外与旅行装备",
+    "工具",
+    "调查工具",
+    "教育",
+    "交通运输",
+    "汽车配件",
+    "旅行",
+    "通讯",
+    "娱乐",
+    "运动与游戏",
+    "枪械子弹",
+    "近战武器"
+   ]
+  },
+  "modern": {
+   "label": "现代",
+   "categories": [
+    "男装",
+    "女装",
+    "通讯",
+    "计算机",
+    "电子器材",
+    "娱乐",
+    "住宿",
+    "医疗用品",
+    "户外与旅行装备",
+    "工具",
+    "机动车",
+    "旅行",
+    "火器、子弹和近战武器"
+   ]
+  }
+ },
+ "entries": [
+  {
+   "era": "1920s",
+   "category": "男装",
+   "subcategory": null,
+   "name": "精纺毛料礼服",
+   "price": "$17.95",
+   "text": "精纺毛料礼服，$17.95",
+   "page": 365
+  },
+  {
+   "era": "1920s",
+   "category": "男装",
+   "subcategory": null,
+   "name": "开司米礼服",
+   "price": "$18.50",
+   "text": "开司米礼服，$18.50",
+   "page": 365
+  },
+  {
+   "era": "1920s",
+   "category": "男装",
+   "subcategory": null,
+   "name": "马海毛礼服西装",
+   "price": "$13.85",
+   "text": "马海毛礼服西装，$13.85",
+   "page": 365
+  },
+  {
+   "era": "1920s",
+   "category": "男装",
+   "subcategory": null,
+   "name": "灯芯绒诺福克夹克",
+   "price": "$9.95",
+   "text": "灯芯绒诺福克夹克，$9.95",
+   "page": 365
+  },
+  {
+   "era": "1920s",
+   "category": "男装",
+   "subcategory": null,
+   "name": "林场连衫裤",
+   "price": "69 美分",
+   "text": "林场连衫裤，69 美分",
+   "page": 365
+  },
+  {
+   "era": "1920s",
+   "category": "男装",
+   "subcategory": null,
+   "name": "风衣",
+   "price": "$9.95-35.00",
+   "text": "风衣，$9.95-35.00",
+   "page": 365
+  },
+  {
+   "era": "1920s",
+   "category": "男装",
+   "subcategory": null,
+   "name": "狗皮大衣",
+   "price": "$37.50",
+   "text": "狗皮大衣，$37.50",
+   "page": 365
+  },
+  {
+   "era": "1920s",
+   "category": "男装",
+   "subcategory": null,
+   "name": "切斯特菲尔德大衣（软领长大衣)",
+   "price": "$19.95",
+   "text": "切斯特菲尔德大衣（软领长大衣)，$19.95",
+   "page": 365
+  },
+  {
+   "era": "1920s",
+   "category": "男装",
+   "subcategory": null,
+   "name": "牛津式皮鞋",
+   "price": "$6.95",
+   "text": "牛津式皮鞋，$6.95",
+   "page": 365
+  },
+  {
+   "era": "1920s",
+   "category": "男装",
+   "subcategory": null,
+   "name": "革制工作鞋",
+   "price": "$4.95",
+   "text": "革制工作鞋，$4.95",
+   "page": 365
+  },
+  {
+   "era": "1920s",
+   "category": "男装",
+   "subcategory": null,
+   "name": "白色法兰绒宽松长裤",
+   "price": "$8.00",
+   "text": "白色法兰绒宽松长裤，$8.00",
+   "page": 365
+  },
+  {
+   "era": "1920s",
+   "category": "男装",
+   "subcategory": null,
+   "name": "花边马裤",
+   "price": "$4.95",
+   "text": "花边马裤，$4.95",
+   "page": 365
+  },
+  {
+   "era": "1920s",
+   "category": "男装",
+   "subcategory": null,
+   "name": "密织棉布衬衫",
+   "price": "$0.79-1.25",
+   "text": "密织棉布衬衫，$0.79-1.25",
+   "page": 365
+  },
+  {
+   "era": "1920s",
+   "category": "男装",
+   "subcategory": null,
+   "name": "细平布礼服衬衫",
+   "price": "$1.95",
+   "text": "细平布礼服衬衫，$1.95",
+   "page": 365
+  },
+  {
+   "era": "1920s",
+   "category": "男装",
+   "subcategory": null,
+   "name": "运动羊毛衫",
+   "price": "$7.69",
+   "text": "运动羊毛衫，$7.69",
+   "page": 365
+  },
+  {
+   "era": "1920s",
+   "category": "男装",
+   "subcategory": null,
+   "name": "费多拉帽",
+   "price": "$4.95",
+   "text": "费多拉帽，$4.95",
+   "page": 365
+  },
+  {
+   "era": "1920s",
+   "category": "男装",
+   "subcategory": null,
+   "name": "毛料高尔夫帽",
+   "price": "79 美分",
+   "text": "毛料高尔夫帽，79 美分",
+   "page": 365
+  },
+  {
+   "era": "1920s",
+   "category": "男装",
+   "subcategory": null,
+   "name": "草帽",
+   "price": "$1.95",
+   "text": "草帽，$1.95",
+   "page": 365
+  },
+  {
+   "era": "1920s",
+   "category": "男装",
+   "subcategory": null,
+   "name": "有衬垫的革制橄榄球头盔",
+   "price": "$3.65",
+   "text": "有衬垫的革制橄榄球头盔，$3.65",
+   "page": 365
+  },
+  {
+   "era": "1920s",
+   "category": "男装",
+   "subcategory": null,
+   "name": "运动衫（恤)",
+   "price": "98 美分",
+   "text": "运动衫（恤)，98 美分",
+   "page": 365
+  },
+  {
+   "era": "1920s",
+   "category": "男装",
+   "subcategory": null,
+   "name": "海豹皮帽",
+   "price": "$16.95",
+   "text": "海豹皮帽，$16.95",
+   "page": 365
+  },
+  {
+   "era": "1920s",
+   "category": "男装",
+   "subcategory": null,
+   "name": "真丝四手结领带",
+   "price": "96 美分",
+   "text": "真丝四手结领带，96 美分",
+   "page": 365
+  },
+  {
+   "era": "1920s",
+   "category": "男装",
+   "subcategory": null,
+   "name": "真丝领带",
+   "price": "50 美分",
+   "text": "真丝领带，50 美分",
+   "page": 365
+  },
+  {
+   "era": "1920s",
+   "category": "男装",
+   "subcategory": null,
+   "name": "蝴蝶领结",
+   "price": "55 美分",
+   "text": "蝴蝶领结，55 美分",
+   "page": 365
+  },
+  {
+   "era": "1920s",
+   "category": "男装",
+   "subcategory": null,
+   "name": "吊袜带",
+   "price": "39 美分",
+   "text": "吊袜带，39 美分",
+   "page": 365
+  },
+  {
+   "era": "1920s",
+   "category": "男装",
+   "subcategory": null,
+   "name": "棉质连衫裤",
+   "price": "$1.48",
+   "text": "棉质连衫裤，$1.48",
+   "page": 365
+  },
+  {
+   "era": "1920s",
+   "category": "男装",
+   "subcategory": null,
+   "name": "袖扣",
+   "price": "40 美分",
+   "text": "袖扣，40 美分",
+   "page": 365
+  },
+  {
+   "era": "1920s",
+   "category": "男装",
+   "subcategory": null,
+   "name": "皮带",
+   "price": "$1.35",
+   "text": "皮带，$1.35",
+   "page": 365
+  },
+  {
+   "era": "1920s",
+   "category": "男装",
+   "subcategory": null,
+   "name": "背带",
+   "price": "79 美分",
+   "text": "背带，79 美分",
+   "page": 365
+  },
+  {
+   "era": "1920s",
+   "category": "男装",
+   "subcategory": null,
+   "name": "登山靴",
+   "price": "$7.25",
+   "text": "登山靴，$7.25",
+   "page": 365
+  },
+  {
+   "era": "1920s",
+   "category": "男装",
+   "subcategory": null,
+   "name": "钉鞋",
+   "price": "$5.25",
+   "text": "钉鞋，$5.25",
+   "page": 365
+  },
+  {
+   "era": "1920s",
+   "category": "男装",
+   "subcategory": null,
+   "name": "泳衣",
+   "price": "$3.45",
+   "text": "泳衣，$3.45",
+   "page": 365
+  },
+  {
+   "era": "1920s",
+   "category": "男装",
+   "subcategory": null,
+   "name": "帆布拖鞋",
+   "price": "75 美分",
+   "text": "帆布拖鞋，75 美分",
+   "page": 365
+  },
+  {
+   "era": "1920s",
+   "category": "女装",
+   "subcategory": null,
+   "name": "定制时装礼服",
+   "price": "$90+",
+   "text": "定制时装礼服，$90+",
+   "page": 365
+  },
+  {
+   "era": "1920s",
+   "category": "女装",
+   "subcategory": null,
+   "name": "真丝绉绸礼服",
+   "price": "$13.95",
+   "text": "真丝绉绸礼服，$13.95",
+   "page": 365
+  },
+  {
+   "era": "1920s",
+   "category": "女装",
+   "subcategory": null,
+   "name": "塔夫绸礼服",
+   "price": "$10.95",
+   "text": "塔夫绸礼服，$10.95",
+   "page": 365
+  },
+  {
+   "era": "1920s",
+   "category": "女装",
+   "subcategory": null,
+   "name": "查米尤斯绉缎礼服",
+   "price": "$10.95",
+   "text": "查米尤斯绉缎礼服，$10.95",
+   "page": 365
+  },
+  {
+   "era": "1920s",
+   "category": "女装",
+   "subcategory": null,
+   "name": "花格布连衣裙",
+   "price": "$2.59",
+   "text": "花格布连衣裙，$2.59",
+   "page": 365
+  },
+  {
+   "era": "1920s",
+   "category": "女装",
+   "subcategory": null,
+   "name": "法式棱纹布礼服",
+   "price": "$10.95",
+   "text": "法式棱纹布礼服，$10.95",
+   "page": 365
+  },
+  {
+   "era": "1920s",
+   "category": "女装",
+   "subcategory": null,
+   "name": "丝质百褶裙",
+   "price": "$7.95",
+   "text": "丝质百褶裙，$7.95",
+   "page": 365
+  },
+  {
+   "era": "1920s",
+   "category": "女装",
+   "subcategory": null,
+   "name": "棉质女衬衫",
+   "price": "$1.98",
+   "text": "棉质女衬衫，$1.98",
+   "page": 365
+  },
+  {
+   "era": "1920s",
+   "category": "女装",
+   "subcategory": null,
+   "name": "精纺毛衣",
+   "price": "$9.48",
+   "text": "精纺毛衣，$9.48",
+   "page": 365
+  },
+  {
+   "era": "1920s",
+   "category": "女装",
+   "subcategory": null,
+   "name": "棉绉纱便服",
+   "price": "88 美分",
+   "text": "棉绉纱便服，88 美分",
+   "page": 365
+  },
+  {
+   "era": "1920s",
+   "category": "女装",
+   "subcategory": null,
+   "name": "巴黎式高跟鞋",
+   "price": "$4.45",
+   "text": "巴黎式高跟鞋，$4.45",
+   "page": 365
+  },
+  {
+   "era": "1920s",
+   "category": "女装",
+   "subcategory": null,
+   "name": "皮制单带拖鞋",
+   "price": "98 美分",
+   "text": "皮制单带拖鞋，98 美分",
+   "page": 365
+  },
+  {
+   "era": "1920s",
+   "category": "女装",
+   "subcategory": null,
+   "name": "天鹅绒暖帽",
+   "price": "$4.44",
+   "text": "天鹅绒暖帽，$4.44",
+   "page": 365
+  },
+  {
+   "era": "1920s",
+   "category": "女装",
+   "subcategory": null,
+   "name": "软缎无檐帽",
+   "price": "$3.69",
+   "text": "软缎无檐帽，$3.69",
+   "page": 365
+  },
+  {
+   "era": "1920s",
+   "category": "女装",
+   "subcategory": null,
+   "name": "人造丝弹性紧身胸衣",
+   "price": "$2.59",
+   "text": "人造丝弹性紧身胸衣，$2.59",
+   "page": 365
+  },
+  {
+   "era": "1920s",
+   "category": "女装",
+   "subcategory": null,
+   "name": "绣花连衣长衬裙",
+   "price": "$1.59",
+   "text": "绣花连衣长衬裙，$1.59",
+   "page": 365
+  },
+  {
+   "era": "1920s",
+   "category": "女装",
+   "subcategory": null,
+   "name": "长筒丝袜（3 双)",
+   "price": "$2.25",
+   "text": "长筒丝袜（3 双)，$2.25",
+   "page": 365
+  },
+  {
+   "era": "1920s",
+   "category": "女装",
+   "subcategory": null,
+   "name": "丝织灯笼裤",
+   "price": "$3.98-4.98",
+   "text": "丝织灯笼裤，$3.98-4.98",
+   "page": 365
+  },
+  {
+   "era": "1920s",
+   "category": "女装",
+   "subcategory": null,
+   "name": "粗呢夹克，备全衬",
+   "price": "$3.95",
+   "text": "粗呢夹克，备全衬，$3.95",
+   "page": 365
+  },
+  {
+   "era": "1920s",
+   "category": "女装",
+   "subcategory": null,
+   "name": "毛皮饰边的天鹅绒大衣",
+   "price": "$39.75",
+   "text": "毛皮饰边的天鹅绒大衣，$39.75",
+   "page": 365
+  },
+  {
+   "era": "1920s",
+   "category": "女装",
+   "subcategory": null,
+   "name": "棕色狐皮大衣",
+   "price": "$198.00",
+   "text": "棕色狐皮大衣，$198.00",
+   "page": 365
+  },
+  {
+   "era": "1920s",
+   "category": "女装",
+   "subcategory": null,
+   "name": "棉质束腰风衣",
+   "price": "$3.98",
+   "text": "棉质束腰风衣，$3.98",
+   "page": 365
+  },
+  {
+   "era": "1920s",
+   "category": "女装",
+   "subcategory": null,
+   "name": "绢束腰风衣",
+   "price": "$8.98",
+   "text": "绢束腰风衣，$8.98",
+   "page": 365
+  },
+  {
+   "era": "1920s",
+   "category": "女装",
+   "subcategory": null,
+   "name": "真丝手袋",
+   "price": "$4.98",
+   "text": "真丝手袋，$4.98",
+   "page": 365
+  },
+  {
+   "era": "1920s",
+   "category": "女装",
+   "subcategory": null,
+   "name": "装饰发梳",
+   "price": "98 美分",
+   "text": "装饰发梳，98 美分",
+   "page": 365
+  },
+  {
+   "era": "1920s",
+   "category": "女装",
+   "subcategory": "户外服饰",
+   "name": "卡其牛仔布",
+   "price": "$1.79",
+   "text": "卡其牛仔布，$1.79",
+   "page": 365
+  },
+  {
+   "era": "1920s",
+   "category": "女装",
+   "subcategory": "户外服饰",
+   "name": "毛呢或亚麻",
+   "price": "$2.98",
+   "text": "毛呢或亚麻，$2.98",
+   "page": 365
+  },
+  {
+   "era": "1920s",
+   "category": "女装",
+   "subcategory": "短衬裤",
+   "name": "卡其牛仔布",
+   "price": "$1.79",
+   "text": "卡其牛仔布，$1.79",
+   "page": 365
+  },
+  {
+   "era": "1920s",
+   "category": "女装",
+   "subcategory": "短衬裤",
+   "name": "灰色毛呢",
+   "price": "$2.98",
+   "text": "灰色毛呢，$2.98",
+   "page": 365
+  },
+  {
+   "era": "1920s",
+   "category": "女装",
+   "subcategory": "短衬裤",
+   "name": "白色亚麻",
+   "price": "$2.98",
+   "text": "白色亚麻，$2.98",
+   "page": 365
+  },
+  {
+   "era": "1920s",
+   "category": "女装",
+   "subcategory": "短衬裤",
+   "name": "卡其紧身裤",
+   "price": "98 美分",
+   "text": "卡其紧身裤，98 美分",
+   "page": 365
+  },
+  {
+   "era": "1920s",
+   "category": "女装",
+   "subcategory": "短衬裤",
+   "name": "户外靴",
+   "price": "$2.59",
+   "text": "户外靴，$2.59",
+   "page": 365
+  },
+  {
+   "era": "1920s",
+   "category": "女装",
+   "subcategory": "短衬裤",
+   "name": "泳衣",
+   "price": "$4.95",
+   "text": "泳衣，$4.95",
+   "page": 365
+  },
+  {
+   "era": "1920s",
+   "category": "女装",
+   "subcategory": "短衬裤",
+   "name": "泳帽",
+   "price": "40 美分",
+   "text": "泳帽，40 美分",
+   "page": 365
+  },
+  {
+   "era": "1920s",
+   "category": "女装",
+   "subcategory": "短衬裤",
+   "name": "帆布拖鞋",
+   "price": "54 美分",
+   "text": "帆布拖鞋，54 美分",
+   "page": 365
+  },
+  {
+   "era": "1920s",
+   "category": "女装",
+   "subcategory": "短衬裤",
+   "name": "泵式鞋（船形高跟鞋)",
+   "price": "$1.29",
+   "text": "泵式鞋（船形高跟鞋)，$1.29",
+   "page": 365
+  },
+  {
+   "era": "1920s",
+   "category": "个人卫生",
+   "subcategory": null,
+   "name": "化妆盒",
+   "price": "$4.98",
+   "text": "化妆盒，$4.98",
+   "page": 365
+  },
+  {
+   "era": "1920s",
+   "category": "个人卫生",
+   "subcategory": null,
+   "name": "男士洗漱用具（10 件)",
+   "price": "$9.98",
+   "text": "男士洗漱用具（10 件)，$9.98",
+   "page": 365
+  },
+  {
+   "era": "1920s",
+   "category": "个人卫生",
+   "subcategory": null,
+   "name": "女士洗漱用具（15 件)",
+   "price": "$22.95",
+   "text": "女士洗漱用具（15 件)，$22.95",
+   "page": 365
+  },
+  {
+   "era": "1920s",
+   "category": "个人卫生",
+   "subcategory": null,
+   "name": "染发剂",
+   "price": "79 美分",
+   "text": "染发剂，79 美分",
+   "page": 365
+  },
+  {
+   "era": "1920s",
+   "category": "个人卫生",
+   "subcategory": null,
+   "name": "卷发棒，小卷",
+   "price": "$2.19",
+   "text": "卷发棒，小卷，$2.19",
+   "page": 365
+  },
+  {
+   "era": "1920s",
+   "category": "个人卫生",
+   "subcategory": null,
+   "name": "发梳",
+   "price": "89 美分",
+   "text": "发梳，89 美分",
+   "page": 365
+  },
+  {
+   "era": "1920s",
+   "category": "个人卫生",
+   "subcategory": null,
+   "name": "法兰绒发网",
+   "price": "25 美分",
+   "text": "法兰绒发网，25 美分",
+   "page": 365
+  },
+  {
+   "era": "1920s",
+   "category": "个人卫生",
+   "subcategory": null,
+   "name": "李施德林牌漱口水",
+   "price": "79 美分",
+   "text": "李施德林牌漱口水，79 美分",
+   "page": 365
+  },
+  {
+   "era": "1920s",
+   "category": "个人卫生",
+   "subcategory": null,
+   "name": "椰油洗发液",
+   "price": "50 美分",
+   "text": "椰油洗发液，50 美分",
+   "page": 365
+  },
+  {
+   "era": "1920s",
+   "category": "个人卫生",
+   "subcategory": null,
+   "name": "肥皂（12 块)",
+   "price": "$1.39",
+   "text": "肥皂（12 块)，$1.39",
+   "page": 365
+  },
+  {
+   "era": "1920s",
+   "category": "个人卫生",
+   "subcategory": null,
+   "name": "爽身粉",
+   "price": "19 美分",
+   "text": "爽身粉，19 美分",
+   "page": 365
+  },
+  {
+   "era": "1920s",
+   "category": "个人卫生",
+   "subcategory": null,
+   "name": "白速得牌牙膏",
+   "price": "39 美分",
+   "text": "白速得牌牙膏，39 美分",
+   "page": 365
+  },
+  {
+   "era": "1920s",
+   "category": "食材",
+   "subcategory": null,
+   "name": "糖渍培根",
+   "price": "25 美分/ 磅",
+   "text": "糖渍培根，25 美分/ 磅",
+   "page": 365
+  },
+  {
+   "era": "1920s",
+   "category": "食材",
+   "subcategory": null,
+   "name": "炖牛肉",
+   "price": "10 美分/ 磅",
+   "text": "炖牛肉，10 美分/ 磅",
+   "page": 365
+  },
+  {
+   "era": "1920s",
+   "category": "食材",
+   "subcategory": null,
+   "name": "博洛尼亚香肠、法兰克福香肠",
+   "price": "19 美分/ 磅",
+   "text": "博洛尼亚香肠、法兰克福香肠，19 美分/ 磅",
+   "page": 365
+  },
+  {
+   "era": "1920s",
+   "category": "食材",
+   "subcategory": null,
+   "name": "布鲁克菲尔德牌黄油",
+   "price": "43 美分/磅",
+   "text": "布鲁克菲尔德牌黄油，43 美分/磅",
+   "page": 365
+  },
+  {
+   "era": "1920s",
+   "category": "食材",
+   "subcategory": null,
+   "name": "胡萝卜",
+   "price": "10 美分/ 束",
+   "text": "胡萝卜，10 美分/ 束",
+   "page": 365
+  },
+  {
+   "era": "1920s",
+   "category": "食材",
+   "subcategory": null,
+   "name": "无花果酱夹馅曲奇",
+   "price": "25 美分/ 磅",
+   "text": "无花果酱夹馅曲奇，25 美分/ 磅",
+   "page": 365
+  },
+  {
+   "era": "1920s",
+   "category": "食材",
+   "subcategory": null,
+   "name": "玉米",
+   "price": "10 美分",
+   "text": "玉米，10 美分",
+   "page": 365
+  },
+  {
+   "era": "1920s",
+   "category": "食材",
+   "subcategory": null,
+   "name": "鸡蛋",
+   "price": "13 美分/12 个",
+   "text": "鸡蛋，13 美分/12 个",
+   "page": 365
+  },
+  {
+   "era": "1920s",
+   "category": "食材",
+   "subcategory": null,
+   "name": "熏小牛火腿",
+   "price": "13 美分/ 磅",
+   "text": "熏小牛火腿，13 美分/ 磅",
+   "page": 365
+  },
+  {
+   "era": "1920s",
+   "category": "食材",
+   "subcategory": null,
+   "name": "羊腿",
+   "price": "40 美分/ 磅",
+   "text": "羊腿，40 美分/ 磅",
+   "page": 365
+  },
+  {
+   "era": "1920s",
+   "category": "食材",
+   "subcategory": null,
+   "name": "斯威夫特牌精炼猪油",
+   "price": "17 美分/磅",
+   "text": "斯威夫特牌精炼猪油，17 美分/磅",
+   "page": 365
+  },
+  {
+   "era": "1920s",
+   "category": "食材",
+   "subcategory": null,
+   "name": "生菜",
+   "price": "10 美分",
+   "text": "生菜，10 美分",
+   "page": 365
+  },
+  {
+   "era": "1920s",
+   "category": "食材",
+   "subcategory": null,
+   "name": "进口橄榄油",
+   "price": "$2.25/ 半加仑( 约1.9 升)",
+   "text": "进口橄榄油，$2.25/ 半加仑( 约1.9 升)",
+   "page": 366
+  },
+  {
+   "era": "1920s",
+   "category": "食材",
+   "subcategory": null,
+   "name": "柑橘",
+   "price": "50 美分/ 磅",
+   "text": "柑橘，50 美分/ 磅",
+   "page": 366
+  },
+  {
+   "era": "1920s",
+   "category": "食材",
+   "subcategory": null,
+   "name": "桃",
+   "price": "15 美分/ 篮",
+   "text": "桃，15 美分/ 篮",
+   "page": 366
+  },
+  {
+   "era": "1920s",
+   "category": "食材",
+   "subcategory": null,
+   "name": "豌豆",
+   "price": "25 美分/2 夸脱（约2.2升)",
+   "text": "豌豆，25 美分/2 夸脱（约2.2升)",
+   "page": 366
+  },
+  {
+   "era": "1920s",
+   "category": "食材",
+   "subcategory": null,
+   "name": "土豆",
+   "price": "45 美分/4 夸脱（约4.4升)",
+   "text": "土豆，45 美分/4 夸脱（约4.4升)",
+   "page": 366
+  },
+  {
+   "era": "1920s",
+   "category": "食材",
+   "subcategory": null,
+   "name": "加州西梅",
+   "price": "24 美分/2 磅",
+   "text": "加州西梅，24 美分/2 磅",
+   "page": 366
+  },
+  {
+   "era": "1920s",
+   "category": "食材",
+   "subcategory": null,
+   "name": "大米",
+   "price": "20 美分/3 磅",
+   "text": "大米，20 美分/3 磅",
+   "page": 366
+  },
+  {
+   "era": "1920s",
+   "category": "食材",
+   "subcategory": null,
+   "name": "西红柿",
+   "price": "10 美分/ 罐",
+   "text": "西红柿，10 美分/ 罐",
+   "page": 366
+  },
+  {
+   "era": "1920s",
+   "category": "外出用餐",
+   "subcategory": null,
+   "name": "大餐(chicken dinner)",
+   "price": "$2.5/ 人份",
+   "text": "大餐(chicken dinner)，$2.5/ 人份",
+   "page": 366
+  },
+  {
+   "era": "1920s",
+   "category": "外出用餐",
+   "subcategory": null,
+   "name": "早餐",
+   "price": "45 美分",
+   "text": "早餐，45 美分",
+   "page": 366
+  },
+  {
+   "era": "1920s",
+   "category": "外出用餐",
+   "subcategory": null,
+   "name": "午餐",
+   "price": "65 美分",
+   "text": "午餐，65 美分",
+   "page": 366
+  },
+  {
+   "era": "1920s",
+   "category": "外出用餐",
+   "subcategory": null,
+   "name": "正餐",
+   "price": "$1.25",
+   "text": "正餐，$1.25",
+   "page": 366
+  },
+  {
+   "era": "1920s",
+   "category": "酒水",
+   "subcategory": null,
+   "name": "劣质杜松子酒（少量)",
+   "price": "10 美分",
+   "text": "劣质杜松子酒（少量)，10 美分",
+   "page": 366
+  },
+  {
+   "era": "1920s",
+   "category": "酒水",
+   "subcategory": null,
+   "name": "鸡尾酒",
+   "price": "25 美分",
+   "text": "鸡尾酒，25 美分",
+   "page": 366
+  },
+  {
+   "era": "1920s",
+   "category": "酒水",
+   "subcategory": null,
+   "name": "红酒（杯)",
+   "price": "75 美分",
+   "text": "红酒（杯)，75 美分",
+   "page": 366
+  },
+  {
+   "era": "1920s",
+   "category": "酒水",
+   "subcategory": null,
+   "name": "啤酒（杯)",
+   "price": "20 美分",
+   "text": "啤酒（杯)，20 美分",
+   "page": 366
+  },
+  {
+   "era": "1920s",
+   "category": "酒水",
+   "subcategory": null,
+   "name": "威士忌（杯)",
+   "price": "25 美分",
+   "text": "威士忌（杯)，25 美分",
+   "page": 366
+  },
+  {
+   "era": "1920s",
+   "category": "酒水",
+   "subcategory": null,
+   "name": "可口可乐(12 盎司，约340 毫升)",
+   "price": "5 美分",
+   "text": "可口可乐(12 盎司，约340 毫升)，5 美分",
+   "page": 366
+  },
+  {
+   "era": "1920s",
+   "category": "住宿",
+   "subcategory": "旅馆（每晚)",
+   "name": "普通旅馆",
+   "price": "$4.50；每周（包括服务)$10.00",
+   "text": "普通旅馆，$4.50；每周（包括服务)$10.00",
+   "page": 366
+  },
+  {
+   "era": "1920s",
+   "category": "住宿",
+   "subcategory": "旅馆（每晚)",
+   "name": "廉价小旅馆",
+   "price": "75 美分",
+   "text": "廉价小旅馆，75 美分",
+   "page": 366
+  },
+  {
+   "era": "1920s",
+   "category": "住宿",
+   "subcategory": "旅馆（每晚)",
+   "name": "高级旅馆",
+   "price": "$9.00；每周（包括服务)$24.00",
+   "text": "高级旅馆，$9.00；每周（包括服务)$24.00",
+   "page": 366
+  },
+  {
+   "era": "1920s",
+   "category": "住宿",
+   "subcategory": "旅馆（每晚)",
+   "name": "豪华宾馆",
+   "price": "$30+",
+   "text": "豪华宾馆，$30+",
+   "page": 366
+  },
+  {
+   "era": "1920s",
+   "category": "住宿",
+   "subcategory": "旅馆（每晚)",
+   "name": "YMCA（基督教青年会) 房间有家具",
+   "price": "$5.00",
+   "text": "YMCA（基督教青年会) 房间有家具，$5.00",
+   "page": 366
+  },
+  {
+   "era": "1920s",
+   "category": "住宿",
+   "subcategory": "旅馆（每晚)",
+   "name": "大型房屋，房租每年",
+   "price": "$1000.00",
+   "text": "大型房屋，房租每年$1000.00",
+   "page": 366
+  },
+  {
+   "era": "1920s",
+   "category": "住宿",
+   "subcategory": "旅馆（每晚)",
+   "name": "中型房屋，房租每月",
+   "price": "$55.00",
+   "text": "中型房屋，房租每月$55.00",
+   "page": 366
+  },
+  {
+   "era": "1920s",
+   "category": "住宿",
+   "subcategory": "旅馆（每晚)",
+   "name": "度假别墅，房租每季",
+   "price": "$350.00",
+   "text": "度假别墅，房租每季$350.00",
+   "page": 366
+  },
+  {
+   "era": "1920s",
+   "category": "住宿",
+   "subcategory": "旅馆（每晚)",
+   "name": "公寓楼，房租每周",
+   "price": "$12.50",
+   "text": "公寓楼，房租每周$12.50",
+   "page": 366
+  },
+  {
+   "era": "1920s",
+   "category": "住宿",
+   "subcategory": "旅馆（每晚)",
+   "name": "一般公寓，房租每周",
+   "price": "$10.00",
+   "text": "一般公寓，房租每周$10.00",
+   "page": 366
+  },
+  {
+   "era": "1920s",
+   "category": "住宿",
+   "subcategory": "旅馆（每晚)",
+   "name": "高级公寓，房租每周",
+   "price": "$40.00",
+   "text": "高级公寓，房租每周$40.00",
+   "page": 366
+  },
+  {
+   "era": "1920s",
+   "category": "房产",
+   "subcategory": null,
+   "name": "乡村大宅(13 房间, 2 马棚)",
+   "price": "$20000+",
+   "text": "乡村大宅(13 房间, 2 马棚)，$20000+",
+   "page": 366
+  },
+  {
+   "era": "1920s",
+   "category": "房产",
+   "subcategory": null,
+   "name": "大型房屋（10 房间)",
+   "price": "$7000+",
+   "text": "大型房屋（10 房间)，$7000+",
+   "page": 366
+  },
+  {
+   "era": "1920s",
+   "category": "房产",
+   "subcategory": null,
+   "name": "城镇房屋(6 房间)",
+   "price": "$4000-8000",
+   "text": "城镇房屋(6 房间), $4000-8000",
+   "page": 366
+  },
+  {
+   "era": "1920s",
+   "category": "房产",
+   "subcategory": null,
+   "name": "普通房屋（8 房间)",
+   "price": "$2900+",
+   "text": "普通房屋（8 房间)，$2900+",
+   "page": 366
+  },
+  {
+   "era": "1920s",
+   "category": "房产",
+   "subcategory": null,
+   "name": "平房（4 房间)",
+   "price": "$3100",
+   "text": "平房（4 房间)，$3100",
+   "page": 366
+  },
+  {
+   "era": "1920s",
+   "category": "房产",
+   "subcategory": "预设的房屋",
+   "name": "Clyde（6 房间)",
+   "price": "$1175",
+   "text": "Clyde（6 房间)，$1175",
+   "page": 366
+  },
+  {
+   "era": "1920s",
+   "category": "房产",
+   "subcategory": "预设的房屋",
+   "name": "Columbine（8 房间)",
+   "price": "$2135",
+   "text": "Columbine（8 房间)，$2135",
+   "page": 366
+  },
+  {
+   "era": "1920s",
+   "category": "房产",
+   "subcategory": "预设的房屋",
+   "name": "Honor（9 房间)",
+   "price": "$3278",
+   "text": "Honor（9 房间)，$3278",
+   "page": 366
+  },
+  {
+   "era": "1920s",
+   "category": "房产",
+   "subcategory": "预设的房屋",
+   "name": "Atlanta（24 房间公寓)",
+   "price": "$4492",
+   "text": "Atlanta（24 房间公寓)，$4492",
+   "page": 366
+  },
+  {
+   "era": "1920s",
+   "category": "家具",
+   "subcategory": null,
+   "name": "胡桃木卧室组合家具",
+   "price": "$199.00",
+   "text": "胡桃木卧室组合家具，$199.00",
+   "page": 366
+  },
+  {
+   "era": "1920s",
+   "category": "家具",
+   "subcategory": null,
+   "name": "法国竹片扶手椅",
+   "price": "$25.00",
+   "text": "法国竹片扶手椅，$25.00",
+   "page": 366
+  },
+  {
+   "era": "1920s",
+   "category": "家具",
+   "subcategory": null,
+   "name": "摇椅",
+   "price": "$25.00",
+   "text": "摇椅，$25.00",
+   "page": 366
+  },
+  {
+   "era": "1920s",
+   "category": "家具",
+   "subcategory": null,
+   "name": "书桌",
+   "price": "$80.00",
+   "text": "书桌，$80.00",
+   "page": 366
+  },
+  {
+   "era": "1920s",
+   "category": "家具",
+   "subcategory": null,
+   "name": "胡桃木厨房组合家具",
+   "price": "$295.00",
+   "text": "胡桃木厨房组合家具，$295.00",
+   "page": 366
+  },
+  {
+   "era": "1920s",
+   "category": "家具",
+   "subcategory": null,
+   "name": "马海毛软垫客厅组合家具",
+   "price": "$395.00",
+   "text": "马海毛软垫客厅组合家具，$395.00",
+   "page": 366
+  },
+  {
+   "era": "1920s",
+   "category": "家具",
+   "subcategory": null,
+   "name": "东方式地毯",
+   "price": "$20.00-$50.00",
+   "text": "东方式地毯，$20.00-$50.00",
+   "page": 366
+  },
+  {
+   "era": "1920s",
+   "category": "家用电器等",
+   "subcategory": null,
+   "name": "电扇",
+   "price": "$10.00",
+   "text": "电扇，$10.00",
+   "page": 366
+  },
+  {
+   "era": "1920s",
+   "category": "家用电器等",
+   "subcategory": null,
+   "name": "52 件套餐具",
+   "price": "$19.95",
+   "text": "52 件套餐具，$19.95",
+   "page": 366
+  },
+  {
+   "era": "1920s",
+   "category": "家用电器等",
+   "subcategory": null,
+   "name": "玻璃罩灯具",
+   "price": "$5.00",
+   "text": "玻璃罩灯具，$5.00",
+   "page": 366
+  },
+  {
+   "era": "1920s",
+   "category": "家用电器等",
+   "subcategory": null,
+   "name": "煤气灶",
+   "price": "$77.00",
+   "text": "煤气灶，$77.00",
+   "page": 366
+  },
+  {
+   "era": "1920s",
+   "category": "家用电器等",
+   "subcategory": null,
+   "name": "冰箱",
+   "price": "$49.50",
+   "text": "冰箱，$49.50",
+   "page": 366
+  },
+  {
+   "era": "1920s",
+   "category": "家用电器等",
+   "subcategory": null,
+   "name": "吸尘器",
+   "price": "$48.00",
+   "text": "吸尘器，$48.00",
+   "page": 366
+  },
+  {
+   "era": "1920s",
+   "category": "家用电器等",
+   "subcategory": null,
+   "name": "洗衣机",
+   "price": "$125.00",
+   "text": "洗衣机，$125.00",
+   "page": 366
+  },
+  {
+   "era": "1920s",
+   "category": "医疗用品",
+   "subcategory": null,
+   "name": "阿司匹林（12 片)",
+   "price": "10 美分",
+   "text": "阿司匹林（12 片)，10 美分",
+   "page": 366
+  },
+  {
+   "era": "1920s",
+   "category": "医疗用品",
+   "subcategory": null,
+   "name": "泻盐（硫酸镁)",
+   "price": "90 美分/ 磅",
+   "text": "泻盐（硫酸镁)，90 美分/ 磅",
+   "page": 366
+  },
+  {
+   "era": "1920s",
+   "category": "医疗用品",
+   "subcategory": null,
+   "name": "消化不良药",
+   "price": "25 美分",
+   "text": "消化不良药，25 美分",
+   "page": 366
+  },
+  {
+   "era": "1920s",
+   "category": "医疗用品",
+   "subcategory": null,
+   "name": "Nature's Remedy 牌轻泻剂",
+   "price": "25美分",
+   "text": "Nature's Remedy 牌轻泻剂, 25美分",
+   "page": 366
+  },
+  {
+   "era": "1920s",
+   "category": "医疗用品",
+   "subcategory": null,
+   "name": "医药箱",
+   "price": "$10.45",
+   "text": "医药箱，$10.45",
+   "page": 366
+  },
+  {
+   "era": "1920s",
+   "category": "医疗用品",
+   "subcategory": null,
+   "name": "手术镊套装",
+   "price": "$3.59",
+   "text": "手术镊套装，$3.59",
+   "page": 366
+  },
+  {
+   "era": "1920s",
+   "category": "医疗用品",
+   "subcategory": null,
+   "name": "手术刀套装",
+   "price": "$1.39",
+   "text": "手术刀套装，$1.39",
+   "page": 366
+  },
+  {
+   "era": "1920s",
+   "category": "医疗用品",
+   "subcategory": null,
+   "name": "皮下注射器",
+   "price": "$12.50",
+   "text": "皮下注射器，$12.50",
+   "page": 366
+  },
+  {
+   "era": "1920s",
+   "category": "医疗用品",
+   "subcategory": null,
+   "name": "喷雾器",
+   "price": "$1.39",
+   "text": "喷雾器，$1.39",
+   "page": 366
+  },
+  {
+   "era": "1920s",
+   "category": "医疗用品",
+   "subcategory": null,
+   "name": "纱布绷带（5 码)",
+   "price": "69 美分",
+   "text": "纱布绷带（5 码)，69 美分",
+   "page": 366
+  },
+  {
+   "era": "1920s",
+   "category": "医疗用品",
+   "subcategory": null,
+   "name": "医用温度计",
+   "price": "69 美分",
+   "text": "医用温度计，69 美分",
+   "page": 366
+  },
+  {
+   "era": "1920s",
+   "category": "医疗用品",
+   "subcategory": null,
+   "name": "医用酒精( 半加仑，1.89 升)",
+   "price": "20美分",
+   "text": "医用酒精( 半加仑，1.89 升)，20美分",
+   "page": 366
+  },
+  {
+   "era": "1920s",
+   "category": "医疗用品",
+   "subcategory": null,
+   "name": "硬橡胶针筒",
+   "price": "69 美分",
+   "text": "硬橡胶针筒，69 美分",
+   "page": 366
+  },
+  {
+   "era": "1920s",
+   "category": "医疗用品",
+   "subcategory": null,
+   "name": "便盆",
+   "price": "$1.79",
+   "text": "便盆，$1.79",
+   "page": 366
+  },
+  {
+   "era": "1920s",
+   "category": "医疗用品",
+   "subcategory": null,
+   "name": "轮椅",
+   "price": "$39.95",
+   "text": "轮椅，$39.95",
+   "page": 366
+  },
+  {
+   "era": "1920s",
+   "category": "医疗用品",
+   "subcategory": null,
+   "name": "枫木拐杖",
+   "price": "$1.59",
+   "text": "枫木拐杖，$1.59",
+   "page": 366
+  },
+  {
+   "era": "1920s",
+   "category": "医疗用品",
+   "subcategory": null,
+   "name": "橡皮膏",
+   "price": "29 美分",
+   "text": "橡皮膏，29 美分",
+   "page": 366
+  },
+  {
+   "era": "1920s",
+   "category": "医疗用品",
+   "subcategory": null,
+   "name": "金属足弓支撑垫",
+   "price": "$1.98",
+   "text": "金属足弓支撑垫，$1.98",
+   "page": 366
+  },
+  {
+   "era": "1920s",
+   "category": "医疗用品",
+   "subcategory": null,
+   "name": "皮革护踝",
+   "price": "98 美分",
+   "text": "皮革护踝，98 美分",
+   "page": 366
+  },
+  {
+   "era": "1920s",
+   "category": "户外与旅行装备",
+   "subcategory": null,
+   "name": "炊具箱",
+   "price": "$8.98",
+   "text": "炊具箱，$8.98",
+   "page": 366
+  },
+  {
+   "era": "1920s",
+   "category": "户外与旅行装备",
+   "subcategory": null,
+   "name": "野炊炉",
+   "price": "$6.10",
+   "text": "野炊炉，$6.10",
+   "page": 366
+  },
+  {
+   "era": "1920s",
+   "category": "户外与旅行装备",
+   "subcategory": null,
+   "name": "真空杯",
+   "price": "89 美分",
+   "text": "真空杯，89 美分",
+   "page": 366
+  },
+  {
+   "era": "1920s",
+   "category": "户外与旅行装备",
+   "subcategory": null,
+   "name": "折叠浴缸",
+   "price": "$6.79",
+   "text": "折叠浴缸，$6.79",
+   "page": 366
+  },
+  {
+   "era": "1920s",
+   "category": "户外与旅行装备",
+   "subcategory": null,
+   "name": "防水毯(58'×96', 147×244cm)",
+   "price": "$5.06",
+   "text": "防水毯(58'×96', 147×244cm),$5.06",
+   "page": 366
+  },
+  {
+   "era": "1920s",
+   "category": "户外与旅行装备",
+   "subcategory": null,
+   "name": "行军床",
+   "price": "$3.65",
+   "text": "行军床，$3.65",
+   "page": 366
+  },
+  {
+   "era": "1920s",
+   "category": "户外与旅行装备",
+   "subcategory": null,
+   "name": "电石灯（光束300')",
+   "price": "$2.59",
+   "text": "电石灯（光束300')，$2.59",
+   "page": 366
+  },
+  {
+   "era": "1920s",
+   "category": "户外与旅行装备",
+   "subcategory": null,
+   "name": "罐装电石（2 磅)",
+   "price": "25 美分",
+   "text": "罐装电石（2 磅)，25 美分",
+   "page": 366
+  },
+  {
+   "era": "1920s",
+   "category": "户外与旅行装备",
+   "subcategory": null,
+   "name": "探照灯",
+   "price": "$5.95",
+   "text": "探照灯，$5.95",
+   "page": 366
+  },
+  {
+   "era": "1920s",
+   "category": "户外与旅行装备",
+   "subcategory": null,
+   "name": "汽油灯（内置油泵)",
+   "price": "$6.59",
+   "text": "汽油灯（内置油泵)，$6.59",
+   "page": 366
+  },
+  {
+   "era": "1920s",
+   "category": "户外与旅行装备",
+   "subcategory": null,
+   "name": "煤油灯",
+   "price": "$1.39",
+   "text": "煤油灯，$1.39",
+   "page": 366
+  },
+  {
+   "era": "1920s",
+   "category": "户外与旅行装备",
+   "subcategory": null,
+   "name": "带遮光装置的提灯",
+   "price": "$1.68",
+   "text": "带遮光装置的提灯，$1.68",
+   "page": 366
+  },
+  {
+   "era": "1920s",
+   "category": "户外与旅行装备",
+   "subcategory": null,
+   "name": "手电筒",
+   "price": "$1.35-2.25",
+   "text": "手电筒，$1.35-2.25",
+   "page": 366
+  },
+  {
+   "era": "1920s",
+   "category": "户外与旅行装备",
+   "subcategory": null,
+   "name": "电池",
+   "price": "60 美分",
+   "text": "电池，60 美分",
+   "page": 366
+  },
+  {
+   "era": "1920s",
+   "category": "户外与旅行装备",
+   "subcategory": null,
+   "name": "笔型手电筒",
+   "price": "$1.00",
+   "text": "笔型手电筒，$1.00",
+   "page": 366
+  },
+  {
+   "era": "1920s",
+   "category": "户外与旅行装备",
+   "subcategory": null,
+   "name": "一次性信号火炬",
+   "price": "27 美分",
+   "text": "一次性信号火炬，27 美分",
+   "page": 366
+  },
+  {
+   "era": "1920s",
+   "category": "户外与旅行装备",
+   "subcategory": null,
+   "name": "单筒望远镜",
+   "price": "$3.45",
+   "text": "单筒望远镜，$3.45",
+   "page": 366
+  },
+  {
+   "era": "1920s",
+   "category": "户外与旅行装备",
+   "subcategory": null,
+   "name": "野外望远镜（3 ～ 6 倍)",
+   "price": "$6.00 ～ $23.00",
+   "text": "野外望远镜（3 ～ 6 倍)，$6.00 ～ $23.00",
+   "page": 366
+  },
+  {
+   "era": "1920s",
+   "category": "户外与旅行装备",
+   "subcategory": null,
+   "name": "双筒望远镜",
+   "price": "$28.50",
+   "text": "双筒望远镜，$28.50",
+   "page": 366
+  },
+  {
+   "era": "1920s",
+   "category": "户外与旅行装备",
+   "subcategory": null,
+   "name": "宝石指南针",
+   "price": "$3.25",
+   "text": "宝石指南针，$3.25",
+   "page": 366
+  },
+  {
+   "era": "1920s",
+   "category": "户外与旅行装备",
+   "subcategory": null,
+   "name": "有盖指南针",
+   "price": "$2.85",
+   "text": "有盖指南针，$2.85",
+   "page": 366
+  },
+  {
+   "era": "1920s",
+   "category": "户外与旅行装备",
+   "subcategory": null,
+   "name": "猎刀",
+   "price": "$2.35",
+   "text": "猎刀，$2.35",
+   "page": 367
+  },
+  {
+   "era": "1920s",
+   "category": "户外与旅行装备",
+   "subcategory": null,
+   "name": "双刃折刀",
+   "price": "$1.20",
+   "text": "双刃折刀，$1.20",
+   "page": 367
+  },
+  {
+   "era": "1920s",
+   "category": "户外与旅行装备",
+   "subcategory": null,
+   "name": "手斧",
+   "price": "98 美分",
+   "text": "手斧，98 美分",
+   "page": 367
+  },
+  {
+   "era": "1920s",
+   "category": "户外与旅行装备",
+   "subcategory": null,
+   "name": "小型动物陷阱（小型捕兽笼)",
+   "price": "$2.48",
+   "text": "小型动物陷阱（小型捕兽笼)，$2.48",
+   "page": 367
+  },
+  {
+   "era": "1920s",
+   "category": "户外与旅行装备",
+   "subcategory": null,
+   "name": "螺旋弹簧动物陷阱( 弹簧捕兽夹)",
+   "price": "$5.98",
+   "text": "螺旋弹簧动物陷阱( 弹簧捕兽夹)，$5.98",
+   "page": 367
+  },
+  {
+   "era": "1920s",
+   "category": "户外与旅行装备",
+   "subcategory": null,
+   "name": "捕熊陷阱",
+   "price": "$11.43",
+   "text": "捕熊陷阱，$11.43",
+   "page": 367
+  },
+  {
+   "era": "1920s",
+   "category": "户外与旅行装备",
+   "subcategory": null,
+   "name": "可拆卸的钓竿滑轮组合",
+   "price": "$9.35",
+   "text": "可拆卸的钓竿滑轮组合，$9.35",
+   "page": 367
+  },
+  {
+   "era": "1920s",
+   "category": "户外与旅行装备",
+   "subcategory": null,
+   "name": "麻包线",
+   "price": "27 美分",
+   "text": "麻包线，27 美分",
+   "page": 367
+  },
+  {
+   "era": "1920s",
+   "category": "户外与旅行装备",
+   "subcategory": null,
+   "name": "计步器",
+   "price": "$1.70",
+   "text": "计步器，$1.70",
+   "page": 367
+  },
+  {
+   "era": "1920s",
+   "category": "户外与旅行装备",
+   "subcategory": null,
+   "name": "重型帆布背包",
+   "price": "$3.45",
+   "text": "重型帆布背包，$3.45",
+   "page": 367
+  },
+  {
+   "era": "1920s",
+   "category": "户外与旅行装备",
+   "subcategory": null,
+   "name": "15 小时蜡烛（12 支)",
+   "price": "62 美分",
+   "text": "15 小时蜡烛（12 支)，62 美分",
+   "page": 367
+  },
+  {
+   "era": "1920s",
+   "category": "户外与旅行装备",
+   "subcategory": null,
+   "name": "防水盒装火柴",
+   "price": "48 美分",
+   "text": "防水盒装火柴，48 美分",
+   "page": 367
+  },
+  {
+   "era": "1920s",
+   "category": "户外与旅行装备",
+   "subcategory": null,
+   "name": "钢质划艇（4 人)",
+   "price": "$35.20",
+   "text": "钢质划艇（4 人)，$35.20",
+   "page": 367
+  },
+  {
+   "era": "1920s",
+   "category": "户外与旅行装备",
+   "subcategory": null,
+   "name": "划艇用2 马力引擎",
+   "price": "$79.95",
+   "text": "划艇用2 马力引擎，$79.95",
+   "page": 367
+  },
+  {
+   "era": "1920s",
+   "category": "户外与旅行装备",
+   "subcategory": null,
+   "name": "帆布和木质独木舟",
+   "price": "$75.00",
+   "text": "帆布和木质独木舟，$75.00",
+   "page": 367
+  },
+  {
+   "era": "1920s",
+   "category": "户外与旅行装备",
+   "subcategory": "行李",
+   "name": "手提包（8 磅)",
+   "price": "$7.45",
+   "text": "手提包（8 磅)，$7.45",
+   "page": 367
+  },
+  {
+   "era": "1920s",
+   "category": "户外与旅行装备",
+   "subcategory": "行李",
+   "name": "手提箱（15 磅)",
+   "price": "$9.95",
+   "text": "手提箱（15 磅)，$9.95",
+   "page": 367
+  },
+  {
+   "era": "1920s",
+   "category": "户外与旅行装备",
+   "subcategory": "行李",
+   "name": "扁行李箱（55 磅)",
+   "price": "$12.00",
+   "text": "扁行李箱（55 磅)，$12.00",
+   "page": 367
+  },
+  {
+   "era": "1920s",
+   "category": "户外与旅行装备",
+   "subcategory": "行李",
+   "name": "衣橱式行李箱（95 磅)",
+   "price": "$54.95",
+   "text": "衣橱式行李箱（95 磅)，$54.95",
+   "page": 367
+  },
+  {
+   "era": "1920s",
+   "category": "户外与旅行装备",
+   "subcategory": "行李",
+   "name": "衣橱式行李箱（115 磅)",
+   "price": "$79.95",
+   "text": "衣橱式行李箱（115 磅)，$79.95",
+   "page": 367
+  },
+  {
+   "era": "1920s",
+   "category": "户外与旅行装备",
+   "subcategory": "行李",
+   "name": "黑漆皮旅行箱",
+   "price": "$12.50",
+   "text": "黑漆皮旅行箱，$12.50",
+   "page": 367
+  },
+  {
+   "era": "1920s",
+   "category": "户外与旅行装备",
+   "subcategory": "帐篷",
+   "name": "7×7 呎",
+   "price": "$11.48",
+   "text": "·7×7 呎，$11.48",
+   "page": 367
+  },
+  {
+   "era": "1920s",
+   "category": "户外与旅行装备",
+   "subcategory": "帐篷",
+   "name": "12×16 呎",
+   "price": "$28.15",
+   "text": "·12×16 呎，$28.15",
+   "page": 367
+  },
+  {
+   "era": "1920s",
+   "category": "户外与旅行装备",
+   "subcategory": "帐篷",
+   "name": "16×24 呎",
+   "price": "$53.48",
+   "text": "·16×24 呎，$53.48",
+   "page": 367
+  },
+  {
+   "era": "1920s",
+   "category": "户外与旅行装备",
+   "subcategory": "帐篷",
+   "name": "防水布24×36 呎",
+   "price": "$39.35",
+   "text": "防水布24×36 呎，$39.35",
+   "page": 367
+  },
+  {
+   "era": "1920s",
+   "category": "户外与旅行装备",
+   "subcategory": "帐篷",
+   "name": "7×7 呎汽车帐篷",
+   "price": "$12.80",
+   "text": "7×7 呎汽车帐篷，$12.80",
+   "page": 367
+  },
+  {
+   "era": "1920s",
+   "category": "户外与旅行装备",
+   "subcategory": "帐篷",
+   "name": "13.5 吋铁质帐篷桩（12 支)",
+   "price": "$1.15",
+   "text": "13.5 吋铁质帐篷桩（12 支)，$1.15",
+   "page": 367
+  },
+  {
+   "era": "1920s",
+   "category": "户外与旅行装备",
+   "subcategory": "帐篷",
+   "name": "车载床铺(auto bed)",
+   "price": "$8.95",
+   "text": "车载床铺(auto bed)，$8.95",
+   "page": 367
+  },
+  {
+   "era": "1920s",
+   "category": "户外与旅行装备",
+   "subcategory": "帐篷",
+   "name": "水壶（1 夸脱，946 毫升)",
+   "price": "$1.69",
+   "text": "水壶（1 夸脱，946 毫升)，$1.69",
+   "page": 367
+  },
+  {
+   "era": "1920s",
+   "category": "户外与旅行装备",
+   "subcategory": "帐篷",
+   "name": "保温水箱（5 加仑，18.9 升)",
+   "price": "$3.98",
+   "text": "保温水箱（5 加仑，18.9 升)，$3.98",
+   "page": 367
+  },
+  {
+   "era": "1920s",
+   "category": "户外与旅行装备",
+   "subcategory": "帐篷",
+   "name": "水袋（1 加仑，3.8 升)",
+   "price": "80 美分",
+   "text": "水袋（1 加仑，3.8 升)，80 美分",
+   "page": 367
+  },
+  {
+   "era": "1920s",
+   "category": "户外与旅行装备",
+   "subcategory": "帐篷",
+   "name": "水袋（2 加仑，7.6 升)",
+   "price": "1.04 美元",
+   "text": "水袋（2 加仑，7.6 升)，1.04 美元",
+   "page": 367
+  },
+  {
+   "era": "1920s",
+   "category": "户外与旅行装备",
+   "subcategory": "帐篷",
+   "name": "水袋（5 加仑，18.9 升)",
+   "price": "2.06美元",
+   "text": "水袋（5 加仑，18.9 升)，2.06美元",
+   "page": 367
+  },
+  {
+   "era": "1920s",
+   "category": "工具",
+   "subcategory": null,
+   "name": "工具套装（20 件套)",
+   "price": "$14.90",
+   "text": "工具套装（20 件套)，$14.90",
+   "page": 367
+  },
+  {
+   "era": "1920s",
+   "category": "工具",
+   "subcategory": null,
+   "name": "手钻（附8 件套钻头)",
+   "price": "$6.15",
+   "text": "手钻（附8 件套钻头)，$6.15",
+   "page": 367
+  },
+  {
+   "era": "1920s",
+   "category": "工具",
+   "subcategory": null,
+   "name": "大型铁滑轮",
+   "price": "$1.75",
+   "text": "大型铁滑轮，$1.75",
+   "page": 367
+  },
+  {
+   "era": "1920s",
+   "category": "工具",
+   "subcategory": null,
+   "name": "挂锁",
+   "price": "95 美分",
+   "text": "挂锁，95 美分",
+   "page": 367
+  },
+  {
+   "era": "1920s",
+   "category": "工具",
+   "subcategory": null,
+   "name": "绳索（50 呎，15 米)",
+   "price": "$8.60",
+   "text": "绳索（50 呎，15 米)，$8.60",
+   "page": 367
+  },
+  {
+   "era": "1920s",
+   "category": "工具",
+   "subcategory": null,
+   "name": "轻绞链（每英尺，每30cm)",
+   "price": "10 美分",
+   "text": "轻绞链（每英尺，每30cm),10 美分",
+   "page": 367
+  },
+  {
+   "era": "1920s",
+   "category": "工具",
+   "subcategory": null,
+   "name": "修表工具箱",
+   "price": "$7.74",
+   "text": "修表工具箱，$7.74",
+   "page": 367
+  },
+  {
+   "era": "1920s",
+   "category": "工具",
+   "subcategory": null,
+   "name": "撬棍",
+   "price": "$2.25",
+   "text": "撬棍，$2.25",
+   "page": 367
+  },
+  {
+   "era": "1920s",
+   "category": "工具",
+   "subcategory": null,
+   "name": "手锯",
+   "price": "$1.65",
+   "text": "手锯，$1.65",
+   "page": 367
+  },
+  {
+   "era": "1920s",
+   "category": "工具",
+   "subcategory": null,
+   "name": "汽油喷灯",
+   "price": "$4.45",
+   "text": "汽油喷灯，$4.45",
+   "page": 367
+  },
+  {
+   "era": "1920s",
+   "category": "工具",
+   "subcategory": null,
+   "name": "电工手套",
+   "price": "$1.98",
+   "text": "电工手套，$1.98",
+   "page": 367
+  },
+  {
+   "era": "1920s",
+   "category": "工具",
+   "subcategory": null,
+   "name": "高空作业工具腰带和安全带",
+   "price": "$3.33",
+   "text": "高空作业工具腰带和安全带，$3.33",
+   "page": 367
+  },
+  {
+   "era": "1920s",
+   "category": "工具",
+   "subcategory": null,
+   "name": "抓绳器",
+   "price": "$2.52",
+   "text": "抓绳器，$2.52",
+   "page": 367
+  },
+  {
+   "era": "1920s",
+   "category": "工具",
+   "subcategory": null,
+   "name": "首饰加工工具48 件套",
+   "price": "$15.98",
+   "text": "首饰加工工具48 件套，$15.98",
+   "page": 367
+  },
+  {
+   "era": "1920s",
+   "category": "工具",
+   "subcategory": null,
+   "name": "砂轮机",
+   "price": "$6.90",
+   "text": "砂轮机，$6.90",
+   "page": 367
+  },
+  {
+   "era": "1920s",
+   "category": "工具",
+   "subcategory": null,
+   "name": "工兵铲",
+   "price": "95 美分",
+   "text": "工兵铲，95 美分",
+   "page": 367
+  },
+  {
+   "era": "1920s",
+   "category": "工具",
+   "subcategory": null,
+   "name": "家庭用工具箱",
+   "price": "$14.90",
+   "text": "家庭用工具箱，$14.90",
+   "page": 367
+  },
+  {
+   "era": "1920s",
+   "category": "调查工具",
+   "subcategory": null,
+   "name": "手铐",
+   "price": "$3.35",
+   "text": "手铐，$3.35",
+   "page": 367
+  },
+  {
+   "era": "1920s",
+   "category": "调查工具",
+   "subcategory": null,
+   "name": "手铐备用钥匙",
+   "price": "28 美分",
+   "text": "手铐备用钥匙，28 美分",
+   "page": 367
+  },
+  {
+   "era": "1920s",
+   "category": "调查工具",
+   "subcategory": null,
+   "name": "警哨",
+   "price": "30 美分",
+   "text": "警哨，30 美分",
+   "page": 367
+  },
+  {
+   "era": "1920s",
+   "category": "调查工具",
+   "subcategory": null,
+   "name": "电话录音机",
+   "price": "$39.95",
+   "text": "电话录音机，$39.95",
+   "page": 367
+  },
+  {
+   "era": "1920s",
+   "category": "调查工具",
+   "subcategory": null,
+   "name": "钢丝录音机",
+   "price": "$129.95",
+   "text": "钢丝录音机，$129.95",
+   "page": 367
+  },
+  {
+   "era": "1920s",
+   "category": "调查工具",
+   "subcategory": null,
+   "name": "腕表",
+   "price": "$5.95",
+   "text": "腕表，$5.95",
+   "page": 367
+  },
+  {
+   "era": "1920s",
+   "category": "调查工具",
+   "subcategory": null,
+   "name": "金怀表",
+   "price": "$35.10",
+   "text": "金怀表，$35.10",
+   "page": 367
+  },
+  {
+   "era": "1920s",
+   "category": "调查工具",
+   "subcategory": null,
+   "name": "自来水笔",
+   "price": "$1.80",
+   "text": "自来水笔，$1.80",
+   "page": 367
+  },
+  {
+   "era": "1920s",
+   "category": "调查工具",
+   "subcategory": null,
+   "name": "自动铅笔",
+   "price": "85 美分",
+   "text": "自动铅笔，85 美分",
+   "page": 367
+  },
+  {
+   "era": "1920s",
+   "category": "调查工具",
+   "subcategory": null,
+   "name": "写字板",
+   "price": "20 美分",
+   "text": "写字板，20 美分",
+   "page": 367
+  },
+  {
+   "era": "1920s",
+   "category": "调查工具",
+   "subcategory": null,
+   "name": "紧身衣",
+   "price": "$9.50",
+   "text": "紧身衣，$9.50",
+   "page": 367
+  },
+  {
+   "era": "1920s",
+   "category": "调查工具",
+   "subcategory": null,
+   "name": "画板",
+   "price": "25 美分",
+   "text": "画板，25 美分",
+   "page": 367
+  },
+  {
+   "era": "1920s",
+   "category": "调查工具",
+   "subcategory": null,
+   "name": "全套潜水装备",
+   "price": "$1200.00",
+   "text": "全套潜水装备，$1200.00",
+   "page": 367
+  },
+  {
+   "era": "1920s",
+   "category": "调查工具",
+   "subcategory": null,
+   "name": "雷明顿牌打字机",
+   "price": "$40.00",
+   "text": "雷明顿牌打字机，$40.00",
+   "page": 367
+  },
+  {
+   "era": "1920s",
+   "category": "调查工具",
+   "subcategory": null,
+   "name": "哈里斯牌打字机",
+   "price": "$66.75",
+   "text": "哈里斯牌打字机，$66.75",
+   "page": 367
+  },
+  {
+   "era": "1920s",
+   "category": "调查工具",
+   "subcategory": null,
+   "name": "便携显微镜",
+   "price": "58 美分",
+   "text": "便携显微镜，58 美分",
+   "page": 367
+  },
+  {
+   "era": "1920s",
+   "category": "调查工具",
+   "subcategory": null,
+   "name": "110 倍桌上显微镜",
+   "price": "$17.50",
+   "text": "110 倍桌上显微镜，$17.50",
+   "page": 367
+  },
+  {
+   "era": "1920s",
+   "category": "调查工具",
+   "subcategory": null,
+   "name": "落地保险柜( 高3 英尺/91cm，重950 磅/431kg)",
+   "price": "$62.50",
+   "text": "落地保险柜( 高3 英尺/91cm，重950 磅/431kg),$62.50",
+   "page": 367
+  },
+  {
+   "era": "1920s",
+   "category": "调查工具",
+   "subcategory": null,
+   "name": "雨伞",
+   "price": "$1.79",
+   "text": "雨伞，$1.79",
+   "page": 367
+  },
+  {
+   "era": "1920s",
+   "category": "调查工具",
+   "subcategory": null,
+   "name": "土耳其水烟斗",
+   "price": "99 美分",
+   "text": "土耳其水烟斗，99 美分",
+   "page": 367
+  },
+  {
+   "era": "1920s",
+   "category": "调查工具",
+   "subcategory": null,
+   "name": "香烟（包)",
+   "price": "10 美分",
+   "text": "香烟（包)，10 美分",
+   "page": 367
+  },
+  {
+   "era": "1920s",
+   "category": "调查工具",
+   "subcategory": null,
+   "name": "雪茄（盒)",
+   "price": "$2.29",
+   "text": "雪茄（盒)，$2.29",
+   "page": 367
+  },
+  {
+   "era": "1920s",
+   "category": "调查工具",
+   "subcategory": null,
+   "name": "全本辞典",
+   "price": "$6.75",
+   "text": "全本辞典，$6.75",
+   "page": 367
+  },
+  {
+   "era": "1920s",
+   "category": "调查工具",
+   "subcategory": null,
+   "name": "十卷本百科全书",
+   "price": "$49.00",
+   "text": "十卷本百科全书，$49.00",
+   "page": 367
+  },
+  {
+   "era": "1920s",
+   "category": "调查工具",
+   "subcategory": null,
+   "name": "湿海绵口罩",
+   "price": "$1.95",
+   "text": "湿海绵口罩，$1.95",
+   "page": 367
+  },
+  {
+   "era": "1920s",
+   "category": "调查工具",
+   "subcategory": null,
+   "name": "三透镜便携放大镜（7 ～ 30倍)",
+   "price": "$1.68",
+   "text": "三透镜便携放大镜（7 ～ 30倍)，$1.68",
+   "page": 367
+  },
+  {
+   "era": "1920s",
+   "category": "调查工具",
+   "subcategory": null,
+   "name": "《圣经》",
+   "price": "$3.98",
+   "text": "《圣经》，$3.98",
+   "page": 367
+  },
+  {
+   "era": "1920s",
+   "category": "调查工具",
+   "subcategory": null,
+   "name": "公文包",
+   "price": "$1.48",
+   "text": "公文包，$1.48",
+   "page": 367
+  },
+  {
+   "era": "1920s",
+   "category": "调查工具",
+   "subcategory": null,
+   "name": "地球仪",
+   "price": "$9.95",
+   "text": "地球仪，$9.95",
+   "page": 367
+  },
+  {
+   "era": "1920s",
+   "category": "调查工具",
+   "subcategory": null,
+   "name": "折叠书桌",
+   "price": "$16.65",
+   "text": "折叠书桌，$16.65",
+   "page": 367
+  },
+  {
+   "era": "1920s",
+   "category": "调查工具",
+   "subcategory": null,
+   "name": "玻璃门书橱（容量200 本)",
+   "price": "$24.65",
+   "text": "玻璃门书橱（容量200 本)，$24.65",
+   "page": 367
+  },
+  {
+   "era": "1920s",
+   "category": "调查工具",
+   "subcategory": null,
+   "name": "婴儿推车",
+   "price": "$34.45",
+   "text": "婴儿推车，$34.45",
+   "page": 367
+  },
+  {
+   "era": "1920s",
+   "category": "调查工具",
+   "subcategory": null,
+   "name": "化学灭火器",
+   "price": "$13.85",
+   "text": "化学灭火器，$13.85",
+   "page": 367
+  },
+  {
+   "era": "1920s",
+   "category": "调查工具",
+   "subcategory": null,
+   "name": "修表眼镜",
+   "price": "45 美分",
+   "text": "修表眼镜，45 美分",
+   "page": 367
+  },
+  {
+   "era": "1920s",
+   "category": "教育",
+   "subcategory": null,
+   "name": "大学学费（学期)",
+   "price": "$275-$480",
+   "text": "大学学费（学期)，$275-$480",
+   "page": 367
+  },
+  {
+   "era": "1920s",
+   "category": "教育",
+   "subcategory": null,
+   "name": "学生食宿（年)",
+   "price": "$350-$520",
+   "text": "学生食宿（年)，$350-$520",
+   "page": 367
+  },
+  {
+   "era": "1920s",
+   "category": "教育",
+   "subcategory": null,
+   "name": "教材（学期)",
+   "price": "$30",
+   "text": "教材（学期)，$30",
+   "page": 367
+  },
+  {
+   "era": "1920s",
+   "category": "交通运输",
+   "subcategory": "机动车（平均价位)",
+   "name": "诺顿摩托车",
+   "price": "$95",
+   "text": "诺顿摩托车，$95",
+   "page": 367
+  },
+  {
+   "era": "1920s",
+   "category": "交通运输",
+   "subcategory": "机动车（平均价位)",
+   "name": "别克D-45",
+   "price": "$1020",
+   "text": "别克D-45，$1020",
+   "page": 367
+  },
+  {
+   "era": "1920s",
+   "category": "交通运输",
+   "subcategory": "机动车（平均价位)",
+   "name": "凯迪拉克55",
+   "price": "$2240",
+   "text": "凯迪拉克55，$2240",
+   "page": 367
+  },
+  {
+   "era": "1920s",
+   "category": "交通运输",
+   "subcategory": "机动车（平均价位)",
+   "name": "雪佛兰Capitol",
+   "price": "$695",
+   "text": "雪佛兰Capitol，$695",
+   "page": 367
+  },
+  {
+   "era": "1920s",
+   "category": "交通运输",
+   "subcategory": "机动车（平均价位)",
+   "name": "克莱斯勒F-58",
+   "price": "$1045",
+   "text": "克莱斯勒F-58，$1045",
+   "page": 367
+  },
+  {
+   "era": "1920s",
+   "category": "交通运输",
+   "subcategory": "机动车（平均价位)",
+   "name": "道奇S/1",
+   "price": "$985",
+   "text": "道奇S/1，$985",
+   "page": 367
+  },
+  {
+   "era": "1920s",
+   "category": "交通运输",
+   "subcategory": "机动车（平均价位)",
+   "name": "杜森堡J 型车",
+   "price": "$20000",
+   "text": "杜森堡J 型车，$20000",
+   "page": 367
+  },
+  {
+   "era": "1920s",
+   "category": "交通运输",
+   "subcategory": "机动车（平均价位)",
+   "name": "福特T 型车",
+   "price": "$360",
+   "text": "福特T 型车，$360",
+   "page": 367
+  },
+  {
+   "era": "1920s",
+   "category": "交通运输",
+   "subcategory": "机动车（平均价位)",
+   "name": "福特A 型车",
+   "price": "$450",
+   "text": "福特A 型车，$450",
+   "page": 367
+  },
+  {
+   "era": "1920s",
+   "category": "交通运输",
+   "subcategory": "机动车（平均价位)",
+   "name": "哈德孙Super Six J 系列",
+   "price": "$1750",
+   "text": "哈德孙Super Six J 系列，$1750",
+   "page": 367
+  },
+  {
+   "era": "1920s",
+   "category": "交通运输",
+   "subcategory": "机动车（平均价位)",
+   "name": "奥兹摩比43-AT",
+   "price": "$1345",
+   "text": "奥兹摩比43-AT，$1345",
+   "page": 367
+  },
+  {
+   "era": "1920s",
+   "category": "交通运输",
+   "subcategory": "机动车（平均价位)",
+   "name": "帕卡德双六缸房车",
+   "price": "$2950",
+   "text": "帕卡德双六缸房车，$2950",
+   "page": 368
+  },
+  {
+   "era": "1920s",
+   "category": "交通运输",
+   "subcategory": "机动车（平均价位)",
+   "name": "皮尔斯箭，1921 年",
+   "price": "$6000",
+   "text": "皮尔斯箭，1921 年，$6000",
+   "page": 368
+  },
+  {
+   "era": "1920s",
+   "category": "交通运输",
+   "subcategory": "机动车（平均价位)",
+   "name": "庞帝克6-28 轿车",
+   "price": "$745",
+   "text": "庞帝克6-28 轿车，$745",
+   "page": 368
+  },
+  {
+   "era": "1920s",
+   "category": "交通运输",
+   "subcategory": "机动车（平均价位)",
+   "name": "斯图贝克标准/ 独裁者",
+   "price": "$995",
+   "text": "斯图贝克标准/ 独裁者，$995",
+   "page": 368
+  },
+  {
+   "era": "1920s",
+   "category": "交通运输",
+   "subcategory": "机动车（平均价位)",
+   "name": "雪佛兰敞篷车",
+   "price": "$570",
+   "text": "雪佛兰敞篷车，$570",
+   "page": 368
+  },
+  {
+   "era": "1920s",
+   "category": "交通运输",
+   "subcategory": "机动车（平均价位)",
+   "name": "哈德森面包车（限载7 人)",
+   "price": "$1450",
+   "text": "哈德森面包车（限载7 人)，$1450",
+   "page": 368
+  },
+  {
+   "era": "1920s",
+   "category": "交通运输",
+   "subcategory": "机动车（平均价位)",
+   "name": "斯图贝克房车（限载5 人)",
+   "price": "$995",
+   "text": "斯图贝克房车（限载5 人)，$995",
+   "page": 368
+  },
+  {
+   "era": "1920s",
+   "category": "交通运输",
+   "subcategory": "机动车（平均价位)",
+   "name": "1920 年二手雪佛兰F.B. 轿车",
+   "price": "$300",
+   "text": "1920 年二手雪佛兰F.B. 轿车，$300",
+   "page": 368
+  },
+  {
+   "era": "1920s",
+   "category": "交通运输",
+   "subcategory": "机动车（平均价位)",
+   "name": "1917 年二手别克",
+   "price": "$75",
+   "text": "1917 年二手别克，$75",
+   "page": 368
+  },
+  {
+   "era": "1920s",
+   "category": "交通运输",
+   "subcategory": "机动车（平均价位)",
+   "name": "雪佛兰皮卡，1929 年",
+   "price": "$545",
+   "text": "雪佛兰皮卡，1929 年，$545",
+   "page": 368
+  },
+  {
+   "era": "1920s",
+   "category": "交通运输",
+   "subcategory": "机动车（平均价位)",
+   "name": "道奇半吨小卡车，1919 年",
+   "price": "$1085",
+   "text": "道奇半吨小卡车，1919 年，$1085",
+   "page": 368
+  },
+  {
+   "era": "1920s",
+   "category": "交通运输",
+   "subcategory": "机动车（平均价位)",
+   "name": "福特TT 卡车，1927 年",
+   "price": "$490",
+   "text": "福特TT 卡车，1927 年，$490",
+   "page": 368
+  },
+  {
+   "era": "1920s",
+   "category": "交通运输",
+   "subcategory": "非美国原产汽车",
+   "name": "英国宾利3 升型",
+   "price": "$9000",
+   "text": "英国宾利3 升型，$9000",
+   "page": 368
+  },
+  {
+   "era": "1920s",
+   "category": "交通运输",
+   "subcategory": "非美国原产汽车",
+   "name": "德国宝马迪克西",
+   "price": "$1225",
+   "text": "德国宝马迪克西，$1225",
+   "page": 368
+  },
+  {
+   "era": "1920s",
+   "category": "交通运输",
+   "subcategory": "非美国原产汽车",
+   "name": "法国雪铁龙 C3",
+   "price": "$800",
+   "text": "法国雪铁龙 C3，$800",
+   "page": 368
+  },
+  {
+   "era": "1920s",
+   "category": "交通运输",
+   "subcategory": "非美国原产汽车",
+   "name": "西班牙希斯帕诺- 苏扎 阿方索",
+   "price": "$4000",
+   "text": "西班牙希斯帕诺- 苏扎 阿方索，$4000",
+   "page": 368
+  },
+  {
+   "era": "1920s",
+   "category": "交通运输",
+   "subcategory": "非美国原产汽车",
+   "name": "意大利蓝旗亚 兰姆达214",
+   "price": "$4050",
+   "text": "意大利蓝旗亚 兰姆达214，$4050",
+   "page": 368
+  },
+  {
+   "era": "1920s",
+   "category": "交通运输",
+   "subcategory": "非美国原产汽车",
+   "name": "德国梅塞迪斯- 奔驰SS",
+   "price": "$7750",
+   "text": "德国梅塞迪斯- 奔驰SS，$7750",
+   "page": 368
+  },
+  {
+   "era": "1920s",
+   "category": "交通运输",
+   "subcategory": "非美国原产汽车",
+   "name": "法国雷诺AX",
+   "price": "$500",
+   "text": "法国雷诺AX，$500",
+   "page": 368
+  },
+  {
+   "era": "1920s",
+   "category": "交通运输",
+   "subcategory": "英国劳斯莱斯",
+   "name": "银魅",
+   "price": "$6750",
+   "text": "银魅，$6750",
+   "page": 368
+  },
+  {
+   "era": "1920s",
+   "category": "交通运输",
+   "subcategory": "英国劳斯莱斯",
+   "name": "幻影Ⅰ型",
+   "price": "$10800",
+   "text": "幻影Ⅰ型，$10800",
+   "page": 368
+  },
+  {
+   "era": "1920s",
+   "category": "汽车配件",
+   "subcategory": null,
+   "name": "轮胎",
+   "price": "$10.95",
+   "text": "轮胎，$10.95",
+   "page": 368
+  },
+  {
+   "era": "1920s",
+   "category": "汽车配件",
+   "subcategory": null,
+   "name": "轮胎修理工具",
+   "price": "32 美分",
+   "text": "轮胎修理工具，32 美分",
+   "page": 368
+  },
+  {
+   "era": "1920s",
+   "category": "汽车配件",
+   "subcategory": null,
+   "name": "轮胎雪地防滑链",
+   "price": "$4.95",
+   "text": "轮胎雪地防滑链，$4.95",
+   "page": 368
+  },
+  {
+   "era": "1920s",
+   "category": "汽车配件",
+   "subcategory": null,
+   "name": "千斤顶",
+   "price": "$1.00",
+   "text": "千斤顶，$1.00",
+   "page": 368
+  },
+  {
+   "era": "1920s",
+   "category": "汽车配件",
+   "subcategory": null,
+   "name": "电瓶",
+   "price": "$14.15",
+   "text": "电瓶，$14.15",
+   "page": 368
+  },
+  {
+   "era": "1920s",
+   "category": "汽车配件",
+   "subcategory": null,
+   "name": "散热器",
+   "price": "$8.69",
+   "text": "散热器，$8.69",
+   "page": 368
+  },
+  {
+   "era": "1920s",
+   "category": "汽车配件",
+   "subcategory": null,
+   "name": "替换汽车头灯",
+   "price": "30 美分",
+   "text": "替换汽车头灯，30 美分",
+   "page": 368
+  },
+  {
+   "era": "1920s",
+   "category": "汽车配件",
+   "subcategory": null,
+   "name": "便携气泵",
+   "price": "$3.25",
+   "text": "便携气泵，$3.25",
+   "page": 368
+  },
+  {
+   "era": "1920s",
+   "category": "汽车配件",
+   "subcategory": null,
+   "name": "聚光灯（※ 雾灯)",
+   "price": "$2.95",
+   "text": "聚光灯（※ 雾灯)，$2.95",
+   "page": 368
+  },
+  {
+   "era": "1920s",
+   "category": "汽车配件",
+   "subcategory": null,
+   "name": "车载行李架",
+   "price": "$1.35",
+   "text": "车载行李架，$1.35",
+   "page": 368
+  },
+  {
+   "era": "1920s",
+   "category": "旅行",
+   "subcategory": "航空",
+   "name": "平均机票价格（每10 英里)",
+   "price": "$2.00",
+   "text": "平均机票价格（每10 英里)，$2.00",
+   "page": 368
+  },
+  {
+   "era": "1920s",
+   "category": "旅行",
+   "subcategory": "航空",
+   "name": "国际航班价格（每100 英里)",
+   "price": "$18.00",
+   "text": "国际航班价格（每100 英里)，$18.00",
+   "page": 368
+  },
+  {
+   "era": "1920s",
+   "category": "旅行",
+   "subcategory": "航空",
+   "name": "瑟布莱斯复翼教练机",
+   "price": "$300.00",
+   "text": "瑟布莱斯复翼教练机，$300.00",
+   "page": 368
+  },
+  {
+   "era": "1920s",
+   "category": "旅行",
+   "subcategory": "航空",
+   "name": "Travel Air 2000 复翼机",
+   "price": "$3000.00",
+   "text": "Travel Air 2000 复翼机，$3000.00",
+   "page": 368
+  },
+  {
+   "era": "1920s",
+   "category": "旅行",
+   "subcategory": "铁路",
+   "name": "50 英里",
+   "price": "$2.00",
+   "text": "50 英里，$2.00",
+   "page": 368
+  },
+  {
+   "era": "1920s",
+   "category": "旅行",
+   "subcategory": "铁路",
+   "name": "100 英里",
+   "price": "$3.00",
+   "text": "100 英里，$3.00",
+   "page": 368
+  },
+  {
+   "era": "1920s",
+   "category": "旅行",
+   "subcategory": "铁路",
+   "name": "500 英里",
+   "price": "$6.00",
+   "text": "500 英里，$6.00",
+   "page": 368
+  },
+  {
+   "era": "1920s",
+   "category": "旅行",
+   "subcategory": "航海（英美)",
+   "name": "头等舱（单程)",
+   "price": "$120.00",
+   "text": "头等舱（单程)，$120.00",
+   "page": 368
+  },
+  {
+   "era": "1920s",
+   "category": "旅行",
+   "subcategory": "航海（英美)",
+   "name": "头等舱（往返)",
+   "price": "$200.00",
+   "text": "头等舱（往返)，$200.00",
+   "page": 368
+  },
+  {
+   "era": "1920s",
+   "category": "旅行",
+   "subcategory": "航海（英美)",
+   "name": "统舱",
+   "price": "$35.00",
+   "text": "统舱，$35.00",
+   "page": 368
+  },
+  {
+   "era": "1920s",
+   "category": "旅行",
+   "subcategory": "航海（英美)",
+   "name": "四人热气球",
+   "price": "$1800+",
+   "text": "四人热气球，$1800+",
+   "page": 368
+  },
+  {
+   "era": "1920s",
+   "category": "旅行",
+   "subcategory": "航海（英美)",
+   "name": "有轨电车票",
+   "price": "10 美分",
+   "text": "有轨电车票，10 美分",
+   "page": 368
+  },
+  {
+   "era": "1920s",
+   "category": "旅行",
+   "subcategory": "航海（英美)",
+   "name": "公交车票",
+   "price": "5 美分",
+   "text": "公交车票，5 美分",
+   "page": 368
+  },
+  {
+   "era": "1920s",
+   "category": "通讯",
+   "subcategory": "电报",
+   "name": "12 字以内",
+   "price": "25 美分",
+   "text": "·12 字以内，25 美分",
+   "page": 368
+  },
+  {
+   "era": "1920s",
+   "category": "通讯",
+   "subcategory": "电报",
+   "name": "每加一字",
+   "price": "2 美分",
+   "text": "·每加一字，2 美分",
+   "page": 368
+  },
+  {
+   "era": "1920s",
+   "category": "通讯",
+   "subcategory": "电报",
+   "name": "国际电报每字",
+   "price": "$1.25",
+   "text": "国际电报每字，$1.25",
+   "page": 368
+  },
+  {
+   "era": "1920s",
+   "category": "通讯",
+   "subcategory": "电报",
+   "name": "邮费（每盎司)",
+   "price": "2 美分",
+   "text": "邮费（每盎司)，2 美分",
+   "page": 368
+  },
+  {
+   "era": "1920s",
+   "category": "通讯",
+   "subcategory": "电报",
+   "name": "明信片",
+   "price": "5-20 美分",
+   "text": "明信片，5-20 美分",
+   "page": 368
+  },
+  {
+   "era": "1920s",
+   "category": "通讯",
+   "subcategory": "电报",
+   "name": "台式收音机",
+   "price": "$49.95",
+   "text": "台式收音机，$49.95",
+   "page": 368
+  },
+  {
+   "era": "1920s",
+   "category": "通讯",
+   "subcategory": "电报",
+   "name": "座机（桥式)",
+   "price": "$15.75",
+   "text": "座机（桥式)，$15.75",
+   "page": 368
+  },
+  {
+   "era": "1920s",
+   "category": "通讯",
+   "subcategory": "电报",
+   "name": "发报机",
+   "price": "$4.25",
+   "text": "发报机，$4.25",
+   "page": 368
+  },
+  {
+   "era": "1920s",
+   "category": "通讯",
+   "subcategory": "电报",
+   "name": "报纸",
+   "price": "5 美分",
+   "text": "报纸，5 美分",
+   "page": 368
+  },
+  {
+   "era": "1920s",
+   "category": "娱乐",
+   "subcategory": null,
+   "name": "电影票，有座",
+   "price": "15 美分",
+   "text": "电影票，有座，15 美分",
+   "page": 368
+  },
+  {
+   "era": "1920s",
+   "category": "娱乐",
+   "subcategory": null,
+   "name": "五分电影票",
+   "price": "5 美分",
+   "text": "五分电影票，5 美分",
+   "page": 368
+  },
+  {
+   "era": "1920s",
+   "category": "娱乐",
+   "subcategory": null,
+   "name": "职业棒球比赛",
+   "price": "$1.00",
+   "text": "职业棒球比赛，$1.00",
+   "page": 368
+  },
+  {
+   "era": "1920s",
+   "category": "娱乐",
+   "subcategory": null,
+   "name": "音乐会（普通座)",
+   "price": "$4.00",
+   "text": "音乐会（普通座)，$4.00",
+   "page": 368
+  },
+  {
+   "era": "1920s",
+   "category": "娱乐",
+   "subcategory": null,
+   "name": "音乐会（包厢)",
+   "price": "$10.00",
+   "text": "音乐会（包厢)，$10.00",
+   "page": 368
+  },
+  {
+   "era": "1920s",
+   "category": "娱乐",
+   "subcategory": null,
+   "name": "四弦班卓琴",
+   "price": "$7.45",
+   "text": "四弦班卓琴，$7.45",
+   "page": 368
+  },
+  {
+   "era": "1920s",
+   "category": "娱乐",
+   "subcategory": null,
+   "name": "黄铜萨克斯",
+   "price": "$69.75",
+   "text": "黄铜萨克斯，$69.75",
+   "page": 368
+  },
+  {
+   "era": "1920s",
+   "category": "娱乐",
+   "subcategory": null,
+   "name": "柜式留声机",
+   "price": "$98.00",
+   "text": "柜式留声机，$98.00",
+   "page": 368
+  },
+  {
+   "era": "1920s",
+   "category": "娱乐",
+   "subcategory": null,
+   "name": "留声机唱片",
+   "price": "75 美分",
+   "text": "留声机唱片，75 美分",
+   "page": 368
+  },
+  {
+   "era": "1920s",
+   "category": "娱乐",
+   "subcategory": null,
+   "name": "布朗尼盒式相机",
+   "price": "$2.29-4.49",
+   "text": "布朗尼盒式相机，$2.29-4.49",
+   "page": 368
+  },
+  {
+   "era": "1920s",
+   "category": "娱乐",
+   "subcategory": null,
+   "name": "胶卷（24 张)",
+   "price": "38 美分",
+   "text": "胶卷（24 张)，38 美分",
+   "page": 368
+  },
+  {
+   "era": "1920s",
+   "category": "娱乐",
+   "subcategory": null,
+   "name": "胶片显影工具",
+   "price": "$4.95",
+   "text": "胶片显影工具，$4.95",
+   "page": 368
+  },
+  {
+   "era": "1920s",
+   "category": "娱乐",
+   "subcategory": null,
+   "name": "柯达可折叠一号相机",
+   "price": "$4.25-28.00",
+   "text": "柯达可折叠一号相机，$4.25-28.00",
+   "page": 368
+  },
+  {
+   "era": "1920s",
+   "category": "娱乐",
+   "subcategory": null,
+   "name": "伊斯曼商用相机",
+   "price": "$140.00",
+   "text": "伊斯曼商用相机，$140.00",
+   "page": 368
+  },
+  {
+   "era": "1920s",
+   "category": "娱乐",
+   "subcategory": null,
+   "name": "16mm 电影胶片与放映机",
+   "price": "$335.00",
+   "text": "16mm 电影胶片与放映机，$335.00",
+   "page": 368
+  },
+  {
+   "era": "1920s",
+   "category": "娱乐",
+   "subcategory": null,
+   "name": "便携式摄像机",
+   "price": "$65.00",
+   "text": "便携式摄像机，$65.00",
+   "page": 368
+  },
+  {
+   "era": "1920s",
+   "category": "娱乐",
+   "subcategory": null,
+   "name": "手风琴",
+   "price": "$8.95",
+   "text": "手风琴，$8.95",
+   "page": 368
+  },
+  {
+   "era": "1920s",
+   "category": "娱乐",
+   "subcategory": null,
+   "name": "尤克里里（带配件)",
+   "price": "$2.75",
+   "text": "尤克里里（带配件)，$2.75",
+   "page": 368
+  },
+  {
+   "era": "1920s",
+   "category": "娱乐",
+   "subcategory": null,
+   "name": "吉他（带配件)",
+   "price": "$9.95",
+   "text": "吉他（带配件)，$9.95",
+   "page": 368
+  },
+  {
+   "era": "1920s",
+   "category": "娱乐",
+   "subcategory": null,
+   "name": "小提琴（带配件)",
+   "price": "$14.95",
+   "text": "小提琴（带配件)，$14.95",
+   "page": 368
+  },
+  {
+   "era": "1920s",
+   "category": "娱乐",
+   "subcategory": null,
+   "name": "军号",
+   "price": "$3.45",
+   "text": "军号，$3.45",
+   "page": 368
+  },
+  {
+   "era": "1920s",
+   "category": "娱乐",
+   "subcategory": null,
+   "name": "风琴",
+   "price": "$127.00",
+   "text": "风琴，$127.00",
+   "page": 368
+  },
+  {
+   "era": "1920s",
+   "category": "娱乐",
+   "subcategory": null,
+   "name": "自动钢琴",
+   "price": "$447.00",
+   "text": "自动钢琴，$447.00",
+   "page": 368
+  },
+  {
+   "era": "1920s",
+   "category": "运动与游戏",
+   "subcategory": null,
+   "name": "陶土弹珠（150 颗)",
+   "price": "15 美分",
+   "text": "陶土弹珠（150 颗)，15 美分",
+   "page": 368
+  },
+  {
+   "era": "1920s",
+   "category": "运动与游戏",
+   "subcategory": null,
+   "name": "玻璃弹珠（25 颗)",
+   "price": "33 美分",
+   "text": "玻璃弹珠（25 颗)，33 美分",
+   "page": 368
+  },
+  {
+   "era": "1920s",
+   "category": "运动与游戏",
+   "subcategory": null,
+   "name": "棒球手套",
+   "price": "$5.45",
+   "text": "棒球手套，$5.45",
+   "page": 368
+  },
+  {
+   "era": "1920s",
+   "category": "运动与游戏",
+   "subcategory": null,
+   "name": "棒球棒",
+   "price": "$1.30",
+   "text": "棒球棒，$1.30",
+   "page": 368
+  },
+  {
+   "era": "1920s",
+   "category": "运动与游戏",
+   "subcategory": null,
+   "name": "棒球接球手面罩与护具",
+   "price": "$14.10",
+   "text": "棒球接球手面罩与护具，$14.10",
+   "page": 368
+  },
+  {
+   "era": "1920s",
+   "category": "运动与游戏",
+   "subcategory": null,
+   "name": "棒球",
+   "price": "55 美分",
+   "text": "棒球，55 美分",
+   "page": 368
+  },
+  {
+   "era": "1920s",
+   "category": "运动与游戏",
+   "subcategory": null,
+   "name": "篮球",
+   "price": "$6.75",
+   "text": "篮球，$6.75",
+   "page": 368
+  },
+  {
+   "era": "1920s",
+   "category": "运动与游戏",
+   "subcategory": null,
+   "name": "橄榄球",
+   "price": "$4.15",
+   "text": "橄榄球，$4.15",
+   "page": 368
+  },
+  {
+   "era": "1920s",
+   "category": "运动与游戏",
+   "subcategory": null,
+   "name": "轮滑鞋",
+   "price": "$1.65",
+   "text": "轮滑鞋，$1.65",
+   "page": 368
+  },
+  {
+   "era": "1920s",
+   "category": "运动与游戏",
+   "subcategory": null,
+   "name": "网球拍带球（3 枚)",
+   "price": "$4.82",
+   "text": "网球拍带球（3 枚)，$4.82",
+   "page": 368
+  },
+  {
+   "era": "1920s",
+   "category": "运动与游戏",
+   "subcategory": null,
+   "name": "新手高尔夫套装（带包)",
+   "price": "$9.25",
+   "text": "新手高尔夫套装（带包)，$9.25",
+   "page": 368
+  },
+  {
+   "era": "1920s",
+   "category": "运动与游戏",
+   "subcategory": null,
+   "name": "专业钢质高尔夫球棒",
+   "price": "$6.15",
+   "text": "专业钢质高尔夫球棒，$6.15",
+   "page": 368
+  },
+  {
+   "era": "1920s",
+   "category": "运动与游戏",
+   "subcategory": null,
+   "name": "高尔夫球包",
+   "price": "$5.95",
+   "text": "高尔夫球包，$5.95",
+   "page": 368
+  },
+  {
+   "era": "1920s",
+   "category": "运动与游戏",
+   "subcategory": null,
+   "name": "拳击手套",
+   "price": "$3.75",
+   "text": "拳击手套，$3.75",
+   "page": 368
+  },
+  {
+   "era": "1920s",
+   "category": "运动与游戏",
+   "subcategory": null,
+   "name": "5 磅哑铃（一对)",
+   "price": "$1.68",
+   "text": "5 磅哑铃（一对)，$1.68",
+   "page": 368
+  },
+  {
+   "era": "1920s",
+   "category": "运动与游戏",
+   "subcategory": null,
+   "name": "竹撑竿，12 英尺(3.65m)",
+   "price": "$7.40",
+   "text": "竹撑竿，12 英尺(3.65m)，$7.40",
+   "page": 368
+  },
+  {
+   "era": "1920s",
+   "category": "运动与游戏",
+   "subcategory": null,
+   "name": "纸牌",
+   "price": "59 美分",
+   "text": "纸牌，59 美分",
+   "page": 368
+  },
+  {
+   "era": "1920s",
+   "category": "运动与游戏",
+   "subcategory": null,
+   "name": "通灵板（美国版碟仙)",
+   "price": "98 美分",
+   "text": "通灵板（美国版碟仙)，98 美分",
+   "page": 368
+  },
+  {
+   "era": "1920s",
+   "category": "运动与游戏",
+   "subcategory": null,
+   "name": "多米诺骨牌",
+   "price": "59 美分",
+   "text": "多米诺骨牌，59 美分",
+   "page": 368
+  },
+  {
+   "era": "1920s",
+   "category": "运动与游戏",
+   "subcategory": null,
+   "name": "象棋",
+   "price": "$1.39",
+   "text": "象棋，$1.39",
+   "page": 368
+  },
+  {
+   "era": "1920s",
+   "category": "运动与游戏",
+   "subcategory": null,
+   "name": "自行车",
+   "price": "$23.95",
+   "text": "自行车，$23.95",
+   "page": 368
+  },
+  {
+   "era": "1920s",
+   "category": "运动与游戏",
+   "subcategory": null,
+   "name": "门球球具",
+   "price": "$2.30",
+   "text": "门球球具，$2.30",
+   "page": 368
+  },
+  {
+   "era": "1920s",
+   "category": "运动与游戏",
+   "subcategory": null,
+   "name": "台球杆",
+   "price": "$1.99",
+   "text": "台球杆，$1.99",
+   "page": 368
+  },
+  {
+   "era": "1920s",
+   "category": "运动与游戏",
+   "subcategory": null,
+   "name": "麻将桌",
+   "price": "$1.80",
+   "text": "麻将桌，$1.80",
+   "page": 369
+  },
+  {
+   "era": "1920s",
+   "category": "枪械子弹",
+   "subcategory": null,
+   "name": ".22 LR（每盒100 发)",
+   "price": "54 美分",
+   "text": ".22 LR（每盒100 发)，54 美分",
+   "page": 369
+  },
+  {
+   "era": "1920s",
+   "category": "枪械子弹",
+   "subcategory": null,
+   "name": ".22 空尖弹（每盒100 发)",
+   "price": "53美分",
+   "text": ".22 空尖弹（每盒100 发)，53美分",
+   "page": 369
+  },
+  {
+   "era": "1920s",
+   "category": "枪械子弹",
+   "subcategory": null,
+   "name": ".25 边缘发火弹（每盒100 发)",
+   "price": "$1.34",
+   "text": ".25 边缘发火弹（每盒100 发)，$1.34",
+   "page": 369
+  },
+  {
+   "era": "1920s",
+   "category": "枪械子弹",
+   "subcategory": null,
+   "name": ".30-06步枪弹（每盒100发)",
+   "price": "$7.63",
+   "text": ".30-06步枪弹（每盒100发)，$7.63",
+   "page": 369
+  },
+  {
+   "era": "1920s",
+   "category": "枪械子弹",
+   "subcategory": null,
+   "name": ".32 WS（Winchester Special）（每盒100 发)",
+   "price": "$5.95",
+   "text": ".32 WS（Winchester Special）（每盒100 发)，$5.95",
+   "page": 369
+  },
+  {
+   "era": "1920s",
+   "category": "枪械子弹",
+   "subcategory": null,
+   "name": ".32-20 温彻斯特（每盒100发)",
+   "price": "$2.97",
+   "text": ".32-20 温彻斯特（每盒100发)，$2.97",
+   "page": 369
+  },
+  {
+   "era": "1920s",
+   "category": "枪械子弹",
+   "subcategory": null,
+   "name": ".38 SC（Short Colt）（每盒100发)",
+   "price": "$1.75",
+   "text": ".38 SC（Short Colt）（每盒100发)，$1.75",
+   "page": 369
+  },
+  {
+   "era": "1920s",
+   "category": "枪械子弹",
+   "subcategory": null,
+   "name": ".38-55 温彻斯特（ 每盒100 发)",
+   "price": "$6.60",
+   "text": ".38-55 温彻斯特（ 每盒100 发)，$6.60",
+   "page": 369
+  },
+  {
+   "era": "1920s",
+   "category": "枪械子弹",
+   "subcategory": null,
+   "name": ".44 大威力弹药（每盒100 发)",
+   "price": "$4.49",
+   "text": ".44 大威力弹药（每盒100 发)，$4.49",
+   "page": 369
+  },
+  {
+   "era": "1920s",
+   "category": "枪械子弹",
+   "subcategory": null,
+   "name": ".45 ACP（每盒100 发)",
+   "price": "$4.43",
+   "text": ".45 ACP（每盒100 发)，$4.43",
+   "page": 369
+  },
+  {
+   "era": "1920s",
+   "category": "枪械子弹",
+   "subcategory": null,
+   "name": "10 号霰弹（每盒25 发)",
+   "price": "$1.00",
+   "text": "10 号霰弹（每盒25 发)，$1.00",
+   "page": 369
+  },
+  {
+   "era": "1920s",
+   "category": "枪械子弹",
+   "subcategory": null,
+   "name": "10 号霰弹（每盒100 发)",
+   "price": "$3.91",
+   "text": "10 号霰弹（每盒100 发)，$3.91",
+   "page": 369
+  },
+  {
+   "era": "1920s",
+   "category": "枪械子弹",
+   "subcategory": null,
+   "name": "12 号霰弹（每盒25 发)",
+   "price": "93 美分",
+   "text": "12 号霰弹（每盒25 发)，93 美分",
+   "page": 369
+  },
+  {
+   "era": "1920s",
+   "category": "枪械子弹",
+   "subcategory": null,
+   "name": "12 号霰弹（每盒100 发)",
+   "price": "$3.63",
+   "text": "12 号霰弹（每盒100 发)，$3.63",
+   "page": 369
+  },
+  {
+   "era": "1920s",
+   "category": "枪械子弹",
+   "subcategory": null,
+   "name": "16 号霰弹（每盒25 发)",
+   "price": "86 美分",
+   "text": "16 号霰弹（每盒25 发)，86 美分",
+   "page": 369
+  },
+  {
+   "era": "1920s",
+   "category": "枪械子弹",
+   "subcategory": null,
+   "name": "16 号霰弹（每盒100 发)",
+   "price": "$3.34",
+   "text": "16 号霰弹（每盒100 发)，$3.34",
+   "page": 369
+  },
+  {
+   "era": "1920s",
+   "category": "枪械子弹",
+   "subcategory": null,
+   "name": "20 号霰弹（每盒25 发)",
+   "price": "85 美分",
+   "text": "20 号霰弹（每盒25 发)，85 美分",
+   "page": 369
+  },
+  {
+   "era": "1920s",
+   "category": "枪械子弹",
+   "subcategory": null,
+   "name": "20 号霰弹（每盒100 发)",
+   "price": "$3.30",
+   "text": "20 号霰弹（每盒100 发)，$3.30",
+   "page": 369
+  },
+  {
+   "era": "1920s",
+   "category": "枪械子弹",
+   "subcategory": null,
+   "name": "12 号单管霰弹枪组件(30\")",
+   "price": "$9.20※",
+   "text": "12 号单管霰弹枪组件(30\")，$9.20※",
+   "page": 369
+  },
+  {
+   "era": "1920s",
+   "category": "枪械子弹",
+   "subcategory": null,
+   "name": "12 号双管霰弹枪组件(30\")",
+   "price": "$21.35※",
+   "text": "12 号双管霰弹枪组件(30\")，$21.35※",
+   "page": 369
+  },
+  {
+   "era": "1920s",
+   "category": "枪械子弹",
+   "subcategory": null,
+   "name": "手枪附加弹夹",
+   "price": "$1.90",
+   "text": "手枪附加弹夹，$1.90",
+   "page": 369
+  },
+  {
+   "era": "1920s",
+   "category": "近战武器",
+   "subcategory": null,
+   "name": "西洋剑",
+   "price": "$12.50",
+   "text": "西洋剑，$12.50",
+   "page": 369
+  },
+  {
+   "era": "1920s",
+   "category": "近战武器",
+   "subcategory": null,
+   "name": "刺刀",
+   "price": "$3.75",
+   "text": "刺刀，$3.75",
+   "page": 369
+  },
+  {
+   "era": "1920s",
+   "category": "近战武器",
+   "subcategory": null,
+   "name": "匕首",
+   "price": "$2.50",
+   "text": "匕首，$2.50",
+   "page": 369
+  },
+  {
+   "era": "1920s",
+   "category": "近战武器",
+   "subcategory": null,
+   "name": "直刃剃刀",
+   "price": "$0.65-5.25",
+   "text": "直刃剃刀，$0.65-5.25",
+   "page": 369
+  },
+  {
+   "era": "1920s",
+   "category": "近战武器",
+   "subcategory": null,
+   "name": "铜指虎",
+   "price": "$1.00",
+   "text": "铜指虎，$1.00",
+   "page": 369
+  },
+  {
+   "era": "1920s",
+   "category": "近战武器",
+   "subcategory": null,
+   "name": "警棍（12 英寸，30cm)",
+   "price": "$1.98",
+   "text": "警棍（12 英寸，30cm)，$1.98",
+   "page": 369
+  },
+  {
+   "era": "1920s",
+   "category": "近战武器",
+   "subcategory": null,
+   "name": "马鞭",
+   "price": "60 美分",
+   "text": "马鞭，60 美分",
+   "page": 369
+  },
+  {
+   "era": "1920s",
+   "category": "近战武器",
+   "subcategory": null,
+   "name": "4 磅伐木斧",
+   "price": "$1.95",
+   "text": "4 磅伐木斧，$1.95",
+   "page": 369
+  },
+  {
+   "era": "1920s",
+   "category": "近战武器",
+   "subcategory": null,
+   "name": "16 英尺（4.9 米)牛鞭",
+   "price": "$1.75",
+   "text": "16 英尺（4.9 米)牛鞭，$1.75",
+   "page": 369
+  },
+  {
+   "era": "modern",
+   "category": "男装",
+   "subcategory": null,
+   "name": "定制真丝正装",
+   "price": "$1000+",
+   "text": "定制真丝正装，$1000+",
+   "page": 369
+  },
+  {
+   "era": "modern",
+   "category": "男装",
+   "subcategory": null,
+   "name": "羊毛细条纹正装",
+   "price": "$350",
+   "text": "羊毛细条纹正装，$350",
+   "page": 369
+  },
+  {
+   "era": "modern",
+   "category": "男装",
+   "subcategory": null,
+   "name": "人造丝混纺正装",
+   "price": "$200",
+   "text": "人造丝混纺正装，$200",
+   "page": 369
+  },
+  {
+   "era": "modern",
+   "category": "男装",
+   "subcategory": null,
+   "name": "宽松慢跑服",
+   "price": "$50",
+   "text": "宽松慢跑服，$50",
+   "page": 369
+  },
+  {
+   "era": "modern",
+   "category": "男装",
+   "subcategory": null,
+   "name": "飞行员皮夹克",
+   "price": "$200",
+   "text": "飞行员皮夹克，$200",
+   "page": 369
+  },
+  {
+   "era": "modern",
+   "category": "男装",
+   "subcategory": null,
+   "name": "皮军大衣",
+   "price": "$250",
+   "text": "皮军大衣，$250",
+   "page": 369
+  },
+  {
+   "era": "modern",
+   "category": "男装",
+   "subcategory": null,
+   "name": "大码斜纹衬衫",
+   "price": "$35",
+   "text": "大码斜纹衬衫，$35",
+   "page": 369
+  },
+  {
+   "era": "modern",
+   "category": "男装",
+   "subcategory": null,
+   "name": "双褶直筒裤",
+   "price": "$36",
+   "text": "双褶直筒裤，$36",
+   "page": 369
+  },
+  {
+   "era": "modern",
+   "category": "男装",
+   "subcategory": null,
+   "name": "圆领棉毛衣",
+   "price": "$35",
+   "text": "圆领棉毛衣，$35",
+   "page": 369
+  },
+  {
+   "era": "modern",
+   "category": "男装",
+   "subcategory": null,
+   "name": "牛仔裤",
+   "price": "$40+",
+   "text": "牛仔裤，$40+",
+   "page": 369
+  },
+  {
+   "era": "modern",
+   "category": "男装",
+   "subcategory": null,
+   "name": "船底休闲皮鞋",
+   "price": "$50",
+   "text": "船底休闲皮鞋，$50",
+   "page": 369
+  },
+  {
+   "era": "modern",
+   "category": "男装",
+   "subcategory": null,
+   "name": "交叉训练运动鞋",
+   "price": "$100",
+   "text": "交叉训练运动鞋，$100",
+   "page": 369
+  },
+  {
+   "era": "modern",
+   "category": "男装",
+   "subcategory": null,
+   "name": "真丝领带",
+   "price": "$35",
+   "text": "真丝领带，$35",
+   "page": 369
+  },
+  {
+   "era": "modern",
+   "category": "男装",
+   "subcategory": null,
+   "name": "保暖内衣",
+   "price": "$15",
+   "text": "保暖内衣，$15",
+   "page": 369
+  },
+  {
+   "era": "modern",
+   "category": "男装",
+   "subcategory": null,
+   "name": "尼龙泳裤",
+   "price": "$15",
+   "text": "尼龙泳裤，$15",
+   "page": 369
+  },
+  {
+   "era": "modern",
+   "category": "男装",
+   "subcategory": null,
+   "name": "有袋马甲",
+   "price": "$60",
+   "text": "有袋马甲，$60",
+   "page": 369
+  },
+  {
+   "era": "modern",
+   "category": "男装",
+   "subcategory": null,
+   "name": "高级登山鞋",
+   "price": "$200",
+   "text": "高级登山鞋，$200",
+   "page": 369
+  },
+  {
+   "era": "modern",
+   "category": "男装",
+   "subcategory": null,
+   "name": "防弹背心",
+   "price": "$600+",
+   "text": "防弹背心，$600+",
+   "page": 369
+  },
+  {
+   "era": "modern",
+   "category": "女装",
+   "subcategory": null,
+   "name": "设计师定制礼服，上身一次",
+   "price": "$500+",
+   "text": "设计师定制礼服，上身一次，$500+",
+   "page": 369
+  },
+  {
+   "era": "modern",
+   "category": "女装",
+   "subcategory": null,
+   "name": "高级真丝垂边礼服",
+   "price": "$400",
+   "text": "高级真丝垂边礼服，$400",
+   "page": 369
+  },
+  {
+   "era": "modern",
+   "category": "女装",
+   "subcategory": null,
+   "name": "腈纶西服",
+   "price": "$150",
+   "text": "腈纶西服，$150",
+   "page": 369
+  },
+  {
+   "era": "modern",
+   "category": "女装",
+   "subcategory": null,
+   "name": "编织人造丝长大衣",
+   "price": "$90",
+   "text": "编织人造丝长大衣，$90",
+   "page": 369
+  },
+  {
+   "era": "modern",
+   "category": "女装",
+   "subcategory": null,
+   "name": "涤纶无褶裤",
+   "price": "$25",
+   "text": "涤纶无褶裤，$25",
+   "page": 369
+  },
+  {
+   "era": "modern",
+   "category": "女装",
+   "subcategory": null,
+   "name": "水洗蓝牛仔裤",
+   "price": "$35",
+   "text": "水洗蓝牛仔裤，$35",
+   "page": 369
+  },
+  {
+   "era": "modern",
+   "category": "女装",
+   "subcategory": null,
+   "name": "机车皮夹克",
+   "price": "$260",
+   "text": "机车皮夹克，$260",
+   "page": 369
+  },
+  {
+   "era": "modern",
+   "category": "女装",
+   "subcategory": null,
+   "name": "羊毛混纺外套",
+   "price": "$190",
+   "text": "羊毛混纺外套，$190",
+   "page": 369
+  },
+  {
+   "era": "modern",
+   "category": "女装",
+   "subcategory": null,
+   "name": "纽扣高领毛衣",
+   "price": "$35",
+   "text": "纽扣高领毛衣，$35",
+   "page": 369
+  },
+  {
+   "era": "modern",
+   "category": "女装",
+   "subcategory": null,
+   "name": "时装印花薄毛裙",
+   "price": "$50",
+   "text": "时装印花薄毛裙，$50",
+   "page": 369
+  },
+  {
+   "era": "modern",
+   "category": "女装",
+   "subcategory": null,
+   "name": "时装轻舞鞋",
+   "price": "$100",
+   "text": "时装轻舞鞋，$100",
+   "page": 369
+  },
+  {
+   "era": "modern",
+   "category": "女装",
+   "subcategory": null,
+   "name": "时装长靴",
+   "price": "$160",
+   "text": "时装长靴，$160",
+   "page": 369
+  },
+  {
+   "era": "modern",
+   "category": "女装",
+   "subcategory": null,
+   "name": "高级登山鞋",
+   "price": "$200",
+   "text": "高级登山鞋，$200",
+   "page": 369
+  },
+  {
+   "era": "modern",
+   "category": "女装",
+   "subcategory": null,
+   "name": "挎包",
+   "price": "$350",
+   "text": "挎包，$350",
+   "page": 369
+  },
+  {
+   "era": "modern",
+   "category": "女装",
+   "subcategory": null,
+   "name": "弹性氨纶自行车运动服",
+   "price": "$20",
+   "text": "弹性氨纶自行车运动服，$20",
+   "page": 369
+  },
+  {
+   "era": "modern",
+   "category": "女装",
+   "subcategory": null,
+   "name": "有袋马甲",
+   "price": "$60",
+   "text": "有袋马甲，$60",
+   "page": 369
+  },
+  {
+   "era": "modern",
+   "category": "女装",
+   "subcategory": null,
+   "name": "防弹背心",
+   "price": "$600+",
+   "text": "防弹背心，$600+",
+   "page": 369
+  },
+  {
+   "era": "modern",
+   "category": "通讯",
+   "subcategory": null,
+   "name": "本地电话业务",
+   "price": "$20",
+   "text": "本地电话业务，$20",
+   "page": 369
+  },
+  {
+   "era": "modern",
+   "category": "通讯",
+   "subcategory": null,
+   "name": "无绳电话",
+   "price": "$50",
+   "text": "无绳电话，$50",
+   "page": 370
+  },
+  {
+   "era": "modern",
+   "category": "通讯",
+   "subcategory": null,
+   "name": "手机",
+   "price": "$50",
+   "text": "手机，$50",
+   "page": 370
+  },
+  {
+   "era": "modern",
+   "category": "计算机",
+   "subcategory": null,
+   "name": "廉价PC",
+   "price": "$100+",
+   "text": "廉价PC，$100+",
+   "page": 370
+  },
+  {
+   "era": "modern",
+   "category": "计算机",
+   "subcategory": null,
+   "name": "笔记本电脑",
+   "price": "$400+",
+   "text": "笔记本电脑，$400+",
+   "page": 370
+  },
+  {
+   "era": "modern",
+   "category": "计算机",
+   "subcategory": null,
+   "name": "高级PC",
+   "price": "$1500+",
+   "text": "高级PC，$1500+",
+   "page": 370
+  },
+  {
+   "era": "modern",
+   "category": "计算机",
+   "subcategory": null,
+   "name": "高级笔记本",
+   "price": "$1300+",
+   "text": "高级笔记本，$1300+",
+   "page": 370
+  },
+  {
+   "era": "modern",
+   "category": "计算机",
+   "subcategory": null,
+   "name": "平板电脑",
+   "price": "$400",
+   "text": "平板电脑，$400",
+   "page": 370
+  },
+  {
+   "era": "modern",
+   "category": "计算机",
+   "subcategory": null,
+   "name": "邮件管理软件",
+   "price": "$200",
+   "text": "邮件管理软件，$200",
+   "page": 370
+  },
+  {
+   "era": "modern",
+   "category": "电子器材",
+   "subcategory": null,
+   "name": "民用波段警用无线电扫描仪",
+   "price": "$90",
+   "text": "民用波段警用无线电扫描仪，$90",
+   "page": 370
+  },
+  {
+   "era": "modern",
+   "category": "电子器材",
+   "subcategory": null,
+   "name": "三波段步话机",
+   "price": "$35",
+   "text": "三波段步话机，$35",
+   "page": 370
+  },
+  {
+   "era": "modern",
+   "category": "电子器材",
+   "subcategory": null,
+   "name": "雷达天线",
+   "price": "$40",
+   "text": "雷达天线，$40",
+   "page": 370
+  },
+  {
+   "era": "modern",
+   "category": "电子器材",
+   "subcategory": null,
+   "name": "35mm 数码单反相机",
+   "price": "$450",
+   "text": "35mm 数码单反相机，$450",
+   "page": 370
+  },
+  {
+   "era": "modern",
+   "category": "电子器材",
+   "subcategory": null,
+   "name": "袖珍一次性相机",
+   "price": "$10",
+   "text": "袖珍一次性相机，$10",
+   "page": 370
+  },
+  {
+   "era": "modern",
+   "category": "电子器材",
+   "subcategory": null,
+   "name": "金属探测器",
+   "price": "$240",
+   "text": "金属探测器，$240",
+   "page": 370
+  },
+  {
+   "era": "modern",
+   "category": "电子器材",
+   "subcategory": null,
+   "name": "盖革计数器",
+   "price": "$400",
+   "text": "盖革计数器，$400",
+   "page": 370
+  },
+  {
+   "era": "modern",
+   "category": "电子器材",
+   "subcategory": null,
+   "name": "运动感应报警器",
+   "price": "$200",
+   "text": "运动感应报警器，$200",
+   "page": 370
+  },
+  {
+   "era": "modern",
+   "category": "电子器材",
+   "subcategory": null,
+   "name": "红外线周界报警器",
+   "price": "$260",
+   "text": "红外线周界报警器，$260",
+   "page": 370
+  },
+  {
+   "era": "modern",
+   "category": "电子器材",
+   "subcategory": null,
+   "name": "电话变声器",
+   "price": "$60",
+   "text": "电话变声器，$60",
+   "page": 370
+  },
+  {
+   "era": "modern",
+   "category": "电子器材",
+   "subcategory": null,
+   "name": "摄像录音笔",
+   "price": "$250",
+   "text": "摄像录音笔，$250",
+   "page": 370
+  },
+  {
+   "era": "modern",
+   "category": "电子器材",
+   "subcategory": null,
+   "name": "电话窃听检测器",
+   "price": "$400",
+   "text": "电话窃听检测器，$400",
+   "page": 370
+  },
+  {
+   "era": "modern",
+   "category": "电子器材",
+   "subcategory": null,
+   "name": "窃听扫描工具",
+   "price": "$900",
+   "text": "窃听扫描工具，$900",
+   "page": 370
+  },
+  {
+   "era": "modern",
+   "category": "电子器材",
+   "subcategory": null,
+   "name": "穿戴式偷拍摄像头",
+   "price": "$200",
+   "text": "穿戴式偷拍摄像头，$200",
+   "page": 370
+  },
+  {
+   "era": "modern",
+   "category": "电子器材",
+   "subcategory": null,
+   "name": "隐蔽录音设备",
+   "price": "$300+",
+   "text": "隐蔽录音设备，$300+",
+   "page": 370
+  },
+  {
+   "era": "modern",
+   "category": "电子器材",
+   "subcategory": null,
+   "name": "窃听设备",
+   "price": "$200+",
+   "text": "窃听设备，$200+",
+   "page": 370
+  },
+  {
+   "era": "modern",
+   "category": "电子器材",
+   "subcategory": null,
+   "name": "夜视仪",
+   "price": "$600+",
+   "text": "夜视仪，$600+",
+   "page": 370
+  },
+  {
+   "era": "modern",
+   "category": "娱乐",
+   "subcategory": null,
+   "name": "LED 电视机",
+   "price": "$1000+",
+   "text": "LED 电视机，$1000+",
+   "page": 370
+  },
+  {
+   "era": "modern",
+   "category": "娱乐",
+   "subcategory": null,
+   "name": "3D 电视机",
+   "price": "$2000+",
+   "text": "3D 电视机，$2000+",
+   "page": 370
+  },
+  {
+   "era": "modern",
+   "category": "娱乐",
+   "subcategory": null,
+   "name": "电影",
+   "price": "$10",
+   "text": "电影，$10",
+   "page": 370
+  },
+  {
+   "era": "modern",
+   "category": "娱乐",
+   "subcategory": null,
+   "name": "流行音乐会",
+   "price": "$50+",
+   "text": "流行音乐会，$50+",
+   "page": 370
+  },
+  {
+   "era": "modern",
+   "category": "娱乐",
+   "subcategory": null,
+   "name": "职业美式足球赛（次座)",
+   "price": "$55",
+   "text": "职业美式足球赛（次座)，$55",
+   "page": 370
+  },
+  {
+   "era": "modern",
+   "category": "娱乐",
+   "subcategory": null,
+   "name": "芭蕾舞演出（次座)",
+   "price": "$65",
+   "text": "芭蕾舞演出（次座)，$65",
+   "page": 370
+  },
+  {
+   "era": "modern",
+   "category": "住宿",
+   "subcategory": null,
+   "name": "经济汽车旅馆",
+   "price": "$40",
+   "text": "经济汽车旅馆，$40",
+   "page": 370
+  },
+  {
+   "era": "modern",
+   "category": "住宿",
+   "subcategory": null,
+   "name": "一般旅馆",
+   "price": "$90+；每周（带服务)$500",
+   "text": "一般旅馆，$90+；每周（带服务)$500",
+   "page": 370
+  },
+  {
+   "era": "modern",
+   "category": "住宿",
+   "subcategory": null,
+   "name": "高级旅馆",
+   "price": "$200+",
+   "text": "高级旅馆，$200+",
+   "page": 370
+  },
+  {
+   "era": "modern",
+   "category": "住宿",
+   "subcategory": null,
+   "name": "大酒店",
+   "price": "$600+",
+   "text": "大酒店，$600+",
+   "page": 370
+  },
+  {
+   "era": "modern",
+   "category": "住宿",
+   "subcategory": null,
+   "name": "房子（年租金)",
+   "price": "$20000+",
+   "text": "房子（年租金)，$20000+",
+   "page": 370
+  },
+  {
+   "era": "modern",
+   "category": "住宿",
+   "subcategory": null,
+   "name": "公寓（周租金)",
+   "price": "$350+",
+   "text": "公寓（周租金)，$350+",
+   "page": 370
+  },
+  {
+   "era": "modern",
+   "category": "医疗用品",
+   "subcategory": null,
+   "name": "医疗箱",
+   "price": "$100",
+   "text": "医疗箱，$100",
+   "page": 370
+  },
+  {
+   "era": "modern",
+   "category": "医疗用品",
+   "subcategory": null,
+   "name": "一次性防毒面罩",
+   "price": "$30",
+   "text": "一次性防毒面罩，$30",
+   "page": 370
+  },
+  {
+   "era": "modern",
+   "category": "医疗用品",
+   "subcategory": null,
+   "name": "完整急救箱",
+   "price": "$60",
+   "text": "完整急救箱，$60",
+   "page": 370
+  },
+  {
+   "era": "modern",
+   "category": "医疗用品",
+   "subcategory": null,
+   "name": "烧伤急救工具",
+   "price": "$160",
+   "text": "烧伤急救工具，$160",
+   "page": 370
+  },
+  {
+   "era": "modern",
+   "category": "医疗用品",
+   "subcategory": null,
+   "name": "便携氧气瓶",
+   "price": "$70",
+   "text": "便携氧气瓶，$70",
+   "page": 370
+  },
+  {
+   "era": "modern",
+   "category": "户外与旅行装备",
+   "subcategory": null,
+   "name": "4 人用炊具",
+   "price": "$25",
+   "text": "4 人用炊具，$25",
+   "page": 370
+  },
+  {
+   "era": "modern",
+   "category": "户外与旅行装备",
+   "subcategory": null,
+   "name": "丙烷野炊炉",
+   "price": "$60",
+   "text": "丙烷野炊炉，$60",
+   "page": 370
+  },
+  {
+   "era": "modern",
+   "category": "户外与旅行装备",
+   "subcategory": null,
+   "name": "便携化学厕所",
+   "price": "$110",
+   "text": "便携化学厕所，$110",
+   "page": 370
+  },
+  {
+   "era": "modern",
+   "category": "户外与旅行装备",
+   "subcategory": null,
+   "name": "涤纶/ 棉睡袋",
+   "price": "$30",
+   "text": "涤纶/ 棉睡袋，$30",
+   "page": 370
+  },
+  {
+   "era": "modern",
+   "category": "户外与旅行装备",
+   "subcategory": null,
+   "name": "极地睡袋",
+   "price": "$200",
+   "text": "极地睡袋，$200",
+   "page": 370
+  },
+  {
+   "era": "modern",
+   "category": "户外与旅行装备",
+   "subcategory": null,
+   "name": "6W 荧光灯",
+   "price": "$30",
+   "text": "6W 荧光灯，$30",
+   "page": 370
+  },
+  {
+   "era": "modern",
+   "category": "户外与旅行装备",
+   "subcategory": null,
+   "name": "防抖双筒望远镜",
+   "price": "$1300",
+   "text": "防抖双筒望远镜，$1300",
+   "page": 370
+  },
+  {
+   "era": "modern",
+   "category": "户外与旅行装备",
+   "subcategory": null,
+   "name": "求生刀",
+   "price": "$65",
+   "text": "求生刀，$65",
+   "page": 370
+  },
+  {
+   "era": "modern",
+   "category": "户外与旅行装备",
+   "subcategory": null,
+   "name": "瑞士军刀",
+   "price": "$30",
+   "text": "瑞士军刀，$30",
+   "page": 370
+  },
+  {
+   "era": "modern",
+   "category": "户外与旅行装备",
+   "subcategory": null,
+   "name": "开山刀（便宜)",
+   "price": "$20",
+   "text": "开山刀（便宜)，$20",
+   "page": 370
+  },
+  {
+   "era": "modern",
+   "category": "户外与旅行装备",
+   "subcategory": null,
+   "name": "10.5mm 干绳索（50 米)",
+   "price": "$250",
+   "text": "10.5mm 干绳索（50 米)，$250",
+   "page": 370
+  },
+  {
+   "era": "modern",
+   "category": "户外与旅行装备",
+   "subcategory": null,
+   "name": "手持GPS",
+   "price": "$260",
+   "text": "手持GPS，$260",
+   "page": 370
+  },
+  {
+   "era": "modern",
+   "category": "户外与旅行装备",
+   "subcategory": null,
+   "name": "登山装备（单人)",
+   "price": "$2000",
+   "text": "登山装备（单人)，$2000",
+   "page": 370
+  },
+  {
+   "era": "modern",
+   "category": "户外与旅行装备",
+   "subcategory": null,
+   "name": "旅行皮划艇（单人)",
+   "price": "$1000",
+   "text": "旅行皮划艇（单人)，$1000",
+   "page": 370
+  },
+  {
+   "era": "modern",
+   "category": "户外与旅行装备",
+   "subcategory": null,
+   "name": "高级水肺装备",
+   "price": "$2500+",
+   "text": "高级水肺装备，$2500+",
+   "page": 370
+  },
+  {
+   "era": "modern",
+   "category": "户外与旅行装备",
+   "subcategory": null,
+   "name": "信号枪",
+   "price": "$100",
+   "text": "信号枪，$100",
+   "page": 370
+  },
+  {
+   "era": "modern",
+   "category": "户外与旅行装备",
+   "subcategory": "行李",
+   "name": "高级书包（15 盎司)",
+   "price": "$60",
+   "text": "高级书包（15 盎司)，$60",
+   "page": 370
+  },
+  {
+   "era": "modern",
+   "category": "户外与旅行装备",
+   "subcategory": "行李",
+   "name": "立式手提袋（5 磅)",
+   "price": "$90",
+   "text": "立式手提袋（5 磅)，$90",
+   "page": 370
+  },
+  {
+   "era": "modern",
+   "category": "户外与旅行装备",
+   "subcategory": "行李",
+   "name": "筒状行李袋（5 磅)",
+   "price": "$30",
+   "text": "筒状行李袋（5 磅)，$30",
+   "page": 370
+  },
+  {
+   "era": "modern",
+   "category": "户外与旅行装备",
+   "subcategory": "帐篷和野营车",
+   "name": "3 房间家庭帐篷",
+   "price": "$70",
+   "text": "3 房间家庭帐篷，$70",
+   "page": 370
+  },
+  {
+   "era": "modern",
+   "category": "户外与旅行装备",
+   "subcategory": "帐篷和野营车",
+   "name": "3 人测地帐篷",
+   "price": "$300",
+   "text": "3 人测地帐篷，$300",
+   "page": 370
+  },
+  {
+   "era": "modern",
+   "category": "户外与旅行装备",
+   "subcategory": "帐篷和野营车",
+   "name": "温尼贝戈RV 房车",
+   "price": "$120000+",
+   "text": "温尼贝戈RV 房车，$120000+",
+   "page": 370
+  },
+  {
+   "era": "modern",
+   "category": "户外与旅行装备",
+   "subcategory": "帐篷和野营车",
+   "name": "发电机（1500W)",
+   "price": "$200",
+   "text": "发电机（1500W)，$200",
+   "page": 370
+  },
+  {
+   "era": "modern",
+   "category": "工具",
+   "subcategory": null,
+   "name": "60 加仑空气压缩机",
+   "price": "$600",
+   "text": "60 加仑空气压缩机，$600",
+   "page": 370
+  },
+  {
+   "era": "modern",
+   "category": "工具",
+   "subcategory": null,
+   "name": "五金工具箱（255 件套)",
+   "price": "$500",
+   "text": "五金工具箱（255 件套)，$500",
+   "page": 370
+  },
+  {
+   "era": "modern",
+   "category": "工具",
+   "subcategory": null,
+   "name": "焊接设备",
+   "price": "$1400",
+   "text": "焊接设备，$1400",
+   "page": 370
+  },
+  {
+   "era": "modern",
+   "category": "工具",
+   "subcategory": null,
+   "name": "开锁工具",
+   "price": "$90",
+   "text": "开锁工具，$90",
+   "page": 370
+  },
+  {
+   "era": "modern",
+   "category": "机动车",
+   "subcategory": null,
+   "name": "宝马摩托车",
+   "price": "$2.3 万",
+   "text": "宝马摩托车，$2.3 万",
+   "page": 370
+  },
+  {
+   "era": "modern",
+   "category": "机动车",
+   "subcategory": null,
+   "name": "杜卡迪街霸摩托车",
+   "price": "$1.3 万",
+   "text": "杜卡迪街霸摩托车，$1.3 万",
+   "page": 370
+  },
+  {
+   "era": "modern",
+   "category": "机动车",
+   "subcategory": null,
+   "name": "劳斯莱斯幽灵轿车",
+   "price": "$26 万",
+   "text": "劳斯莱斯幽灵轿车，$26 万",
+   "page": 370
+  },
+  {
+   "era": "modern",
+   "category": "机动车",
+   "subcategory": null,
+   "name": "阿斯顿马丁DB9",
+   "price": "$20.05 万",
+   "text": "阿斯顿马丁DB9，$20.05 万",
+   "page": 370
+  },
+  {
+   "era": "modern",
+   "category": "机动车",
+   "subcategory": null,
+   "name": "凯迪拉克SUV",
+   "price": "$6.2 万",
+   "text": "凯迪拉克SUV，$6.2 万",
+   "page": 370
+  },
+  {
+   "era": "modern",
+   "category": "机动车",
+   "subcategory": null,
+   "name": "宝马1 系",
+   "price": "$3.8 万",
+   "text": "宝马1 系，$3.8 万",
+   "page": 370
+  },
+  {
+   "era": "modern",
+   "category": "机动车",
+   "subcategory": null,
+   "name": "雪佛兰科尔维特折篷跑车",
+   "price": "$5.4万",
+   "text": "雪佛兰科尔维特折篷跑车，$5.4万",
+   "page": 370
+  },
+  {
+   "era": "modern",
+   "category": "机动车",
+   "subcategory": null,
+   "name": "道奇SUV",
+   "price": "$3.3 万",
+   "text": "道奇SUV，$3.3 万",
+   "page": 370
+  },
+  {
+   "era": "modern",
+   "category": "机动车",
+   "subcategory": null,
+   "name": "丰田普锐斯",
+   "price": "$2.7 万",
+   "text": "丰田普锐斯，$2.7 万",
+   "page": 370
+  },
+  {
+   "era": "modern",
+   "category": "机动车",
+   "subcategory": null,
+   "name": "福特福克斯",
+   "price": "$1.65 万",
+   "text": "福特福克斯，$1.65 万",
+   "page": 370
+  },
+  {
+   "era": "modern",
+   "category": "旅行",
+   "subcategory": null,
+   "name": "机票（每10 英里)",
+   "price": "$1.40-9.80",
+   "text": "机票（每10 英里)，$1.40-9.80",
+   "page": 370
+  },
+  {
+   "era": "modern",
+   "category": "旅行",
+   "subcategory": null,
+   "name": "国际航班（每100 英里)",
+   "price": "$22-28",
+   "text": "国际航班（每100 英里)，$22-28",
+   "page": 370
+  },
+  {
+   "era": "modern",
+   "category": "旅行",
+   "subcategory": "火车票",
+   "name": "50英里",
+   "price": "$6.25",
+   "text": "50英里，$6.25",
+   "page": 370
+  },
+  {
+   "era": "modern",
+   "category": "旅行",
+   "subcategory": "火车票",
+   "name": "100英里",
+   "price": "$12.50",
+   "text": "100英里，$12.50",
+   "page": 370
+  },
+  {
+   "era": "modern",
+   "category": "旅行",
+   "subcategory": "火车票",
+   "name": "500英里",
+   "price": "$62.50",
+   "text": "500英里，$62.50",
+   "page": 370
+  },
+  {
+   "era": "modern",
+   "category": "旅行",
+   "subcategory": "海运（英美)",
+   "name": "头等舱，单程",
+   "price": "$3500+",
+   "text": "头等舱，单程，$3500+",
+   "page": 370
+  },
+  {
+   "era": "modern",
+   "category": "旅行",
+   "subcategory": "海运（英美)",
+   "name": "标准舱，单程",
+   "price": "$1600+",
+   "text": "标准舱，单程，$1600+",
+   "page": 370
+  },
+  {
+   "era": "modern",
+   "category": "旅行",
+   "subcategory": "海运（英美)",
+   "name": "货船运费",
+   "price": "$1400+",
+   "text": "货船运费，$1400+",
+   "page": 370
+  },
+  {
+   "era": "modern",
+   "category": "火器、子弹和近战武器",
+   "subcategory": null,
+   "name": ".22 LR（每盒500 发)",
+   "price": "$21",
+   "text": ".22 LR（每盒500 发)，$21",
+   "page": 370
+  },
+  {
+   "era": "modern",
+   "category": "火器、子弹和近战武器",
+   "subcategory": null,
+   "name": ".220 高速(.220 Swift)（每盒50发)",
+   "price": "$24",
+   "text": ".220 高速(.220 Swift)（每盒50发)，$24",
+   "page": 370
+  },
+  {
+   "era": "modern",
+   "category": "火器、子弹和近战武器",
+   "subcategory": null,
+   "name": ".25 ACP（每盒50 发)",
+   "price": "$15",
+   "text": ".25 ACP（每盒50 发)，$15",
+   "page": 370
+  },
+  {
+   "era": "modern",
+   "category": "火器、子弹和近战武器",
+   "subcategory": null,
+   "name": ".30 卡宾枪弹（每盒50 发)",
+   "price": "$15",
+   "text": ".30 卡宾枪弹（每盒50 发)，$15",
+   "page": 370
+  },
+  {
+   "era": "modern",
+   "category": "火器、子弹和近战武器",
+   "subcategory": null,
+   "name": ".30-06 步枪弹( 每盒50 发)",
+   "price": "$15",
+   "text": ".30-06 步枪弹( 每盒50 发), $15",
+   "page": 370
+  },
+  {
+   "era": "modern",
+   "category": "火器、子弹和近战武器",
+   "subcategory": null,
+   "name": ".357 马格南（每盒50 发)",
+   "price": "$22",
+   "text": ".357 马格南（每盒50 发)，$22",
+   "page": 370
+  },
+  {
+   "era": "modern",
+   "category": "火器、子弹和近战武器",
+   "subcategory": null,
+   "name": ".38 SPC（每盒50 发)",
+   "price": "$17",
+   "text": ".38 SPC（每盒50 发)，$17",
+   "page": 370
+  },
+  {
+   "era": "modern",
+   "category": "火器、子弹和近战武器",
+   "subcategory": null,
+   "name": "5.56 毫米弹（每盒50 发)",
+   "price": "$24",
+   "text": "5.56 毫米弹（每盒50 发)，$24",
+   "page": 370
+  },
+  {
+   "era": "modern",
+   "category": "火器、子弹和近战武器",
+   "subcategory": null,
+   "name": "9 毫米鲁格弹（每盒50 发)",
+   "price": "$12",
+   "text": "9 毫米鲁格弹（每盒50 发)，$12",
+   "page": 370
+  },
+  {
+   "era": "modern",
+   "category": "火器、子弹和近战武器",
+   "subcategory": null,
+   "name": ".44 马格南子弹（每盒50 发)",
+   "price": "$39",
+   "text": ".44 马格南子弹（每盒50 发)，$39",
+   "page": 371
+  },
+  {
+   "era": "modern",
+   "category": "火器、子弹和近战武器",
+   "subcategory": null,
+   "name": ".45 自动手枪子弹(.45 ACP)( 每盒100 发)",
+   "price": "$23",
+   "text": ".45 自动手枪子弹(.45 ACP)( 每盒100 发)，$23",
+   "page": 371
+  },
+  {
+   "era": "modern",
+   "category": "火器、子弹和近战武器",
+   "subcategory": null,
+   "name": "10 号霰弹（每盒25 发)",
+   "price": "$40",
+   "text": "10 号霰弹（每盒25 发)，$40",
+   "page": 371
+  },
+  {
+   "era": "modern",
+   "category": "火器、子弹和近战武器",
+   "subcategory": null,
+   "name": "12 号霰弹（每盒25 发)",
+   "price": "$30",
+   "text": "12 号霰弹（每盒25 发)，$30",
+   "page": 371
+  },
+  {
+   "era": "modern",
+   "category": "火器、子弹和近战武器",
+   "subcategory": null,
+   "name": "16 号霰弹（每盒25 发)",
+   "price": "$26",
+   "text": "16 号霰弹（每盒25 发)，$26",
+   "page": 371
+  },
+  {
+   "era": "modern",
+   "category": "火器、子弹和近战武器",
+   "subcategory": null,
+   "name": "20 号霰弹（每盒25 发)",
+   "price": "$28",
+   "text": "20 号霰弹（每盒25 发)，$28",
+   "page": 371
+  },
+  {
+   "era": "modern",
+   "category": "火器、子弹和近战武器",
+   "subcategory": null,
+   "name": "非法消音器（手枪)",
+   "price": "$1000+",
+   "text": "非法消音器（手枪)，$1000+",
+   "page": 371
+  },
+  {
+   "era": "modern",
+   "category": "火器、子弹和近战武器",
+   "subcategory": null,
+   "name": "激光瞄准器",
+   "price": "$300+",
+   "text": "激光瞄准器，$300+",
+   "page": 371
+  },
+  {
+   "era": "modern",
+   "category": "火器、子弹和近战武器",
+   "subcategory": null,
+   "name": "光学瞄准镜",
+   "price": "$200+",
+   "text": "光学瞄准镜，$200+",
+   "page": 371
+  },
+  {
+   "era": "modern",
+   "category": "火器、子弹和近战武器",
+   "subcategory": null,
+   "name": "手持电击器",
+   "price": "$50+",
+   "text": "手持电击器，$50+",
+   "page": 371
+  },
+  {
+   "era": "modern",
+   "category": "火器、子弹和近战武器",
+   "subcategory": null,
+   "name": "电击警棍",
+   "price": "$65",
+   "text": "电击警棍，$65",
+   "page": 371
+  },
+  {
+   "era": "modern",
+   "category": "火器、子弹和近战武器",
+   "subcategory": null,
+   "name": "辣椒水",
+   "price": "$16",
+   "text": "辣椒水，$16",
+   "page": 371
+  },
+  {
+   "era": "modern",
+   "category": "火器、子弹和近战武器",
+   "subcategory": null,
+   "name": "铝指虎",
+   "price": "$20",
+   "text": "铝指虎，$20",
+   "page": 371
+  },
+  {
+   "era": "modern",
+   "category": "火器、子弹和近战武器",
+   "subcategory": null,
+   "name": "复合弩",
+   "price": "$600+",
+   "text": "复合弩，$600+",
+   "page": 371
+  },
+  {
+   "era": "modern",
+   "category": "火器、子弹和近战武器",
+   "subcategory": null,
+   "name": "弩箭（12 支)",
+   "price": "$38",
+   "text": "弩箭（12 支)，$38",
+   "page": 371
+  },
+  {
+   "era": "modern",
+   "category": "火器、子弹和近战武器",
+   "subcategory": null,
+   "name": "吹箭筒（带镖)",
+   "price": "$35",
+   "text": "吹箭筒（带镖)，$35",
+   "page": 371
+  },
+  {
+   "era": "modern",
+   "category": "火器、子弹和近战武器",
+   "subcategory": null,
+   "name": "弹药带",
+   "price": "$60",
+   "text": "弹药带，$60",
+   "page": 371
+  },
+  {
+   "era": "modern",
+   "category": "火器、子弹和近战武器",
+   "subcategory": null,
+   "name": "双节棍",
+   "price": "$25",
+   "text": "双节棍，$25",
+   "page": 371
+  }
+ ],
+ "blackMarket": {
+  "title": "1920 年代黑市武器",
+  "note": "稀有或非法的武器可在黑市购买；价格为 1920 年代近似值，交易过程可能被警察干涉或遭卖家打劫。",
+  "count": 9,
+  "entries": [
+   {
+    "name": "汤普森冲锋枪",
+    "detail": "每支1D6×$50。",
+    "text": "汤普森冲锋枪，每支1D6×$50。"
+   },
+   {
+    "name": ".30 口径机枪",
+    "detail": "每支1D100×$50。",
+    "text": ".30 口径机枪，每支1D100×$50。"
+   },
+   {
+    "name": ".30 口径穿甲弹",
+    "detail": "一战时生产的每500 颗$25。",
+    "text": ".30 口径穿甲弹，一战时生产的每500 颗$25。"
+   },
+   {
+    "name": ".50 口径水冷式机枪",
+    "detail": "每支1D100×$30+$300。",
+    "text": ".50 口径水冷式机枪，每支1D100×$30+$300。"
+   },
+   {
+    "name": ".50 口径穿甲弹",
+    "detail": "一战时生产的每500 颗$45。",
+    "text": ".50 口径穿甲弹，一战时生产的每500 颗$45。"
+   },
+   {
+    "name": "60mm 野战迫击炮",
+    "detail": "每门1D6×$200。",
+    "text": "60mm 野战迫击炮，每门1D6×$200。"
+   },
+   {
+    "name": "60mm 榴弹",
+    "detail": "每枚$2（4D6，半径3 码，30%哑弹率)。",
+    "text": "60mm 榴弹，每枚$2（4D6，半径3 码，30%哑弹率)。"
+   },
+   {
+    "name": "75mm 野战火炮",
+    "detail": "每门1D100×$100+$800。",
+    "text": "75mm 野战火炮，每门1D100×$100+$800。"
+   },
+   {
+    "name": "75mm 穿甲弹或照明弹",
+    "detail": "一战时生产的每枚$10。",
+    "text": "75mm 穿甲弹或照明弹，一战时生产的每枚$10。"
+   }
+  ]
+ }
+}

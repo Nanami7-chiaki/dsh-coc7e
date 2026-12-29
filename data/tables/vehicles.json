@@ -1,0 +1,87 @@
+{
+  "kind": "vehicles",
+  "title": "表Ⅴ 载具速度表 / 表Ⅵ 交通事故",
+  "source": "《克苏鲁的呼唤》第七版 第七章 追逐（PDF 123–124 / 书 122–123）",
+  "count": 27,
+  "notes": [
+    "载具的 MOV 数据为现代载具；1920 年代载具的 MOV 可下降约 20%（由 KP 裁定）。",
+    "载具每 10 点伤害使体格减少 1（小数点舍去，不足 10 点的伤害忽略）；体格降到原有的一半以下（小数点舍去）即损坏，驾驶相关检定承受 1 个惩罚骰；体格降到 0 时载具报废/失去行动能力。",
+    "乘客护甲用于保护车上/甲板上的人员；乘客数中的 + 表示可搭载更多乘员。"
+  ],
+  "categories": [
+    {
+      "key": "car",
+      "label": "汽车",
+      "skill": "汽车驾驶",
+      "note": "下表的载具使用汽车驾驶技能。",
+      "vehicles": [
+        { "name": "经济型轿车", "mov": 13, "build": 4, "armor": 1, "passengers": "3或4" },
+        { "name": "标准轿车", "mov": 14, "build": 5, "armor": 2, "passengers": "4" },
+        { "name": "豪华轿车", "mov": 15, "build": 6, "armor": 2, "passengers": "4" },
+        { "name": "跑车", "mov": 16, "build": 5, "armor": 2, "passengers": "1" },
+        { "name": "敞篷小货车", "mov": 14, "build": 6, "armor": 2, "passengers": "2+" },
+        { "name": "中型卡车", "mov": 13, "build": 7, "armor": 2, "passengers": "2+" },
+        { "name": "半挂式卡车", "mov": 13, "build": 9, "armor": 2, "passengers": "3+" },
+        { "name": "轻型摩托车", "mov": 13, "build": 1, "armor": 0, "passengers": "1" },
+        { "name": "重型摩托车", "mov": 16, "build": 3, "armor": 0, "passengers": "1" }
+      ]
+    },
+    {
+      "key": "air",
+      "label": "空中载具",
+      "skill": "驾驶",
+      "note": "下表的载具使用驾驶技能。其中许多载具都需要大量乘员进行操作。",
+      "vehicles": [
+        { "name": "飞艇", "mov": 12, "build": 10, "armor": 2, "passengers": "112+" },
+        { "name": "螺旋桨飞机", "mov": 15, "build": 5, "armor": 1, "passengers": "4+" },
+        { "name": "轰炸机", "mov": 17, "build": 11, "armor": 2, "passengers": "10+" },
+        { "name": "喷气式飞机", "mov": 18, "build": 11, "armor": 3, "passengers": "50+" },
+        { "name": "直升机", "mov": 15, "build": 5, "armor": 2, "passengers": "15+" }
+      ]
+    },
+    {
+      "key": "heavy",
+      "label": "重型载具",
+      "skill": "操作重型机械",
+      "note": "下表的载具需要专门的训练才能学会操作，但操作重型机械技能可以用于代替。",
+      "vehicles": [
+        { "name": "坦克", "mov": 11, "build": 20, "armor": 24, "passengers": "4" },
+        { "name": "蒸汽列车", "mov": 12, "build": 12, "armor": 1, "passengers": "400+" },
+        { "name": "现代列车", "mov": 15, "build": 14, "armor": 2, "passengers": "400+" }
+      ]
+    },
+    {
+      "key": "other",
+      "label": "其他移动方式",
+      "skill": "骑乘",
+      "note": "下表的载具使用骑乘技能。",
+      "vehicles": [
+        { "name": "马，载有骑手", "mov": 11, "build": 4, "armor": 0, "passengers": "1" },
+        { "name": "四马马车", "mov": 10, "build": 3, "armor": 0, "passengers": "6+" },
+        { "name": "自行车", "mov": 10, "build": 0.5, "armor": 0, "passengers": "1" }
+      ]
+    },
+    {
+      "key": "water",
+      "label": "水面载具",
+      "skill": "驾驶",
+      "note": "下表的载具使用驾驶技能。其中许多载具都需要大量乘员进行操作。表格中的护甲应用于甲板上的人员。",
+      "vehicles": [
+        { "name": "划艇", "mov": 4, "build": 2, "armor": 0, "passengers": "3" },
+        { "name": "气垫船", "mov": 12, "build": 3, "armor": 0, "passengers": "22" },
+        { "name": "摩托艇", "mov": 14, "build": 3, "armor": 0, "passengers": "6" },
+        { "name": "游轮", "mov": 11, "build": 32, "armor": 0, "passengers": "2300+" },
+        { "name": "战列舰", "mov": 11, "build": 65, "armor": 0, "passengers": "1800+" },
+        { "name": "航空母舰", "mov": 11, "build": 75, "armor": 0, "passengers": "3200+" },
+        { "name": "潜艇", "mov": 12, "build": 24, "armor": 0, "passengers": "120+" }
+      ]
+    }
+  ],
+  "accidents": [
+    { "key": "light", "label": "轻微事故", "damage": "1D3-1", "examples": "与其他车辆发生侧面刮擦、擦过路灯柱、撞到邮筒、与人或体型类似的生物相撞（普通难度险境）" },
+    { "key": "moderate", "label": "中度事故", "damage": "1D6", "examples": "撞到牛或大型的鹿、与重型摩托车或经济型轿车相撞（困难难度险境）" },
+    { "key": "severe", "label": "严重事故", "damage": "1D10", "examples": "与普通轿车、路灯柱或树木相撞（极难难度险境）" },
+    { "key": "chaos", "label": "场面混乱", "damage": "2D10", "examples": "与卡车、巴士或大树相撞" },
+    { "key": "catastrophe", "label": "道路惨案", "damage": "5D10", "examples": "与重型卡车或列车相撞、被陨石击中" }
+  ]
+}

@@ -1,0 +1,4 @@
+node_modules/
+.coc7e/
+*.tgz
+!vendor/**
